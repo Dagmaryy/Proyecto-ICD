@@ -4,6 +4,7 @@ Reporta dos metricas: la que incluye duplicados (inflada) y la que
 colapsa especificaciones repetidas (honesta).
 """
 import json
+import unicodedata
 from pathlib import Path
 
 import numpy as np
@@ -15,12 +16,23 @@ from sklearn.model_selection import KFold, cross_val_predict
 BASE = Path(__file__).resolve().parents[2]
 RUTA = BASE / "data" / "final" / "JSON" / "motos_electricas_300_enriquecido.json"
 
+# Grafía canónica con acento para las marcas cuya clave sin acentos la pierde.
+# La clave de agrupación es insensible a acentos (NFD, como en
+# marcas_apiladas.py y top_marcas_global.py), pero la grafía mostrada
+# mantiene el acento en formato título (ej. 'Halcón').
+GRAFIA_CANONICA = {
+    'halcon': 'Halcón',
+}
+
 
 def normalizar_marca(m):
     if not m:
         return "Sin marca"
-    m = str(m).strip().lower()
-    return m.capitalize()
+    clave = ''.join(
+        c for c in unicodedata.normalize('NFD', str(m).strip())
+        if unicodedata.category(c) != 'Mn'
+    ).lower()
+    return GRAFIA_CANONICA.get(clave, clave.capitalize())
 
 
 def cargar_datos():
