@@ -1,6 +1,11 @@
 """
 Grafico de dispersion: precio vs autonomia en motos electricas.
 Uso: source venv/bin/activate && python src/analysis/grafico_dispersion.py
+
+CORREGIDO (2026-12-02): Plotly rechaza NaN en size="potencia", y el script
+solo descartaba los anuncios sin precio o sin autonomia (261 filas, de las
+que 30 no tienen potencia). Ahora se descartan tambien los anuncios sin
+potencia cuando esa columna se usa como tamaño (231 filas).
 """
 from pathlib import Path
 import pandas as pd
@@ -51,11 +56,14 @@ df = df.rename(columns={col_precio: "precio", col_aut: "autonomia"})
 if col_pot:
     df = df.rename(columns={col_pot: "potencia"})
 
-df = df.dropna(subset=["precio", "autonomia"])
+# La potencia se usa como tamaño de los puntos: Plotly rechaza NaN en
+# size, así que se descartan también los anuncios sin potencia declarada.
+subset = ["precio", "autonomia"] + (["potencia"] if "potencia" in df.columns else [])
+df = df.dropna(subset=subset)
 df = df[(df["precio"] >= 100) & (df["precio"] <= 5000)]
 df = df[(df["autonomia"] > 0) & (df["autonomia"] <= 300)]
 
-print(f"Dispersion sobre {len(df)} motos electricas con precio y autonomia")
+print(f"Dispersion sobre {len(df)} motos electricas con precio, autonomia y potencia")
 
 if "potencia" in df.columns:
     fig = px.scatter(df, x="autonomia", y="precio",
@@ -78,7 +86,7 @@ fig.update_traces(marker=dict(line=dict(width=1, color="white"),
 _layout_base(fig,
              "Precio vs autonomía en motos eléctricas",
              "Cada punto es un anuncio. El tamaño refleja la potencia del motor.",
-             f"Fuente: {len(df)} motos eléctricas con precio y autonomía declarados. "
+             f"Fuente: {len(df)} motos eléctricas con precio, autonomía y potencia declarados. "
              "Filtro: precio $100–$5,000, autonomía 1–300 km.",
              altura=560)
 fig.update_xaxes(showgrid=True, gridcolor="#F3F4F6")

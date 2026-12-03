@@ -135,7 +135,7 @@ Por su parte, el mercado de motos de combustión (N=272) presenta un comportamie
 Las características medianas generales son:
 *   **Año de Fabricación Mediano:** 2026 (n=41; lo que indica una gran presencia de vehículos nuevos o muy recientes).
 *   **Kilometraje Mediano:** 3,000 km (n=21; solo 21 de 300 anuncios declaran kilometraje, y uno de ellos, un Mishozuki 150 cc, declara 240,280 km, probablemente un error de captura).
-*   **Marcas dominantes:** Suzuki (30 anuncios), Lifan (22), Katzu (14) y Halcón (14), Ava (9) y MT (9). 97 anuncios de combustión no declaran marca y no entran en este conteo.
+*   **Marcas dominantes:** Suzuki (30 anuncios), Lifan (22), Katzu (14) y Halcón (19), Ava (9) y MT (9). 97 anuncios de combustión no declaran marca y no entran en este conteo.
 
 **Conclusión del análisis técnico:** Mientras que el mercado eléctrico compite por ofrecer más autonomía y vatios al menor precio posible, el mercado de combustión se mantiene dominado por marcas históricas (Suzuki, Lifan) que ofrecen motos de 125cc a 150cc, con año de fabricación reciente y kilometrajes muy bajos (3,000 km, n=21). Esto sugiere que el comprador de combustión busca durabilidad mecánica, repuestos fáciles de encontrar y un precio de entrada asequible (alrededor de $1,950 USD), en lugar de eficiencia energética o altas prestaciones.
 

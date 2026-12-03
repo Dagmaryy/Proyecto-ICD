@@ -1,5 +1,18 @@
 import pandas as pd
 import os
+import unicodedata
+
+
+def _sin_acentos(s):
+    """Quita los diacríticos (NFD + eliminar marcas combinantes)."""
+    s = unicodedata.normalize('NFD', str(s))
+    return ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+
+
+def _marca_key(m):
+    """Clave de agrupación: sin acentos, sin espacios extra, en minúsculas."""
+    return _sin_acentos(str(m).strip()).lower()
+
 
 def generar_datos_apilados():
     base = 'data/final/JSON/'
@@ -18,15 +31,26 @@ def generar_datos_apilados():
     df_total = pd.concat(dfs, ignore_index=True).dropna(subset=['marca'])
 
     # Normalizar la marca antes de contar: la misma marca aparecía partida por
-    # capitalización ('CHALLENGER'/'Challenger', 'KATZU'/'Katzu', 'HALCÓN'/'Halcón').
-    # Se agrupa por minúsculas (sin tocar los acentos: 'Halcon' y 'Halcón' son
-    # marcas distintas) y se muestra en formato título cuando había variantes.
+    # capitalización ('CHALLENGER'/'Challenger', 'KATZU'/'Katzu') y por acentos
+    # ('Halcon'/'Halcón' se contaban por separado: 18 + 14 en vez de 32).
+    # Se agrupa por la clave sin acentos y en minúsculas; la grafía que se
+    # muestra es la única variante si solo hay una, y si hay varias se prefiere
+    # la variante con acento más frecuente en formato título ('Halcón'), o la
+    # clave capitalizada cuando ninguna variante lleva acento ('Challenger').
     df_total['marca'] = df_total['marca'].astype(str).str.strip()
-    df_total['marca_key'] = df_total['marca'].str.lower()
+    df_total['marca_key'] = df_total['marca'].map(_marca_key)
     canon = {}
     for key, grp in df_total.groupby('marca_key'):
         variantes = grp['marca'].unique()
-        canon[key] = variantes[0] if len(variantes) == 1 else key.capitalize()
+        if len(variantes) == 1:
+            canon[key] = variantes[0]
+        else:
+            con_acento = [v for v in variantes if _sin_acentos(v) != v]
+            if con_acento:
+                mejor = max(con_acento, key=lambda v: grp['marca'].eq(v).sum())
+                canon[key] = mejor.capitalize()
+            else:
+                canon[key] = key.capitalize()
     df_total['marca'] = df_total['marca_key'].map(canon)
 
     # Crosstab (Matriz de marcas por categoría)
