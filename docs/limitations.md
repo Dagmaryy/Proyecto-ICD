@@ -8,11 +8,11 @@ Un fallo crítico en la partición de Linux durante el desarrollo obligó a dete
 
 ## 2. Informalidad del mercado
 
-El alto porcentaje de nulos en los campos de "estado" (83.2%) y "papeles" (62.7%) impidió generar un análisis concluyente sobre la legalidad y condición de los vehículos.
+El alto porcentaje de nulos en los campos de "estado" (72.4%) y "papeles" (62.7%) impidió generar un análisis concluyente sobre la legalidad y condición de los vehículos.
 
 ## 3. Filtrado de fuentes normativas
 
-Las 49 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos (triciclos, remolques, vehículos de cuatro ruedas).
+Las 57 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos (triciclos, remolques, vehículos de cuatro ruedas).
 
 ## 4. Cobertura del canal informal
 
@@ -36,7 +36,7 @@ Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de
 
 ## 9. Subrepresentación del universo importado
 
-Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Fuentes oficiales reportan 19,443 motos eléctricas importadas, lo que da una idea de la escala del mercado que subyace a los anuncios analizados.
+Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Cubadebate (a partir de Granma) reporta 19,443 ciclomotores y motocicletas eléctricas importados directamente por personas naturales como equipaje no acompañado o envío, al cierre de junio de 2026, lo que da una idea de la escala del mercado que subyace a los anuncios analizados.
 
 ## 10. Canal formal sin entrevistas primarias
 

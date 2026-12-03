@@ -1,33 +1,16 @@
+"""Clustering global por precio y (antes) variante de combustión.
+
+La variante de combustión con kilometraje se eliminó: el script canónico
+de combustión es clustering_combustion.py (precio+cilindrada, n=272,
+Silhouette 0.575). La variante con kilometraje usaba n=20 y dejaba un
+clúster de 1 solo anuncio por el atípico de 240,280 km.
+"""
+
 import pandas as pd
 import os
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import silhouette_score
-
-def clustering_combustion():
-    print("=== CLUSTERING: MOTOS DE COMBUSTIÓN ===")
-    df = pd.read_json('data/final/JSON/motos_combustion_300_enriquecido.json')
-    cols = ['precio_usd', 'cilindrada_cc', 'kilometraje_km']
-    df_clean = df.dropna(subset=cols).copy()
-    
-    X_scaled = StandardScaler().fit_transform(df_clean[cols])
-    kmeans = KMeans(n_clusters=3, random_state=42, n_init=10)
-    df_clean['cluster'] = kmeans.fit_predict(X_scaled)
-    
-    centros = StandardScaler().fit(df_clean[cols])
-    centros_reales = centros.inverse_transform(kmeans.cluster_centers_)
-    orden = centros_reales[:, 0].argsort()
-    etiquetas = ['Gama Baja', 'Gama Media', 'Gama Alta']
-    
-    for i, idx in enumerate(orden):
-        subset = df_clean[df_clean['cluster'] == idx]
-        print(f"\n{etiquetas[i]} ({len(subset)} anuncios):")
-        print(f"  Precio Promedio: ${subset['precio_usd'].mean():.0f} USD")
-        print(f"  Cilindrada Promedio: {subset['cilindrada_cc'].mean():.0f} cc")
-        print(f"  Kilometraje Promedio: {subset['kilometraje_km'].mean():.0f} km")
-        
-    sil = silhouette_score(X_scaled, df_clean['cluster'])
-    print(f"\nSilhouette Score (Combustión): {sil:.3f}")
 
 def clustering_global():
     print("\n\n=== CLUSTERING GLOBAL: TODAS LAS VERTICALES (POR PRECIO) ===")
@@ -48,8 +31,9 @@ def clustering_global():
     df_total = pd.concat(dfs, ignore_index=True).dropna(subset=['precio_usd'])
     
     X = df_total[['precio_usd']]
+    X_scaled = StandardScaler().fit_transform(X)
     kmeans = KMeans(n_clusters=3, random_state=42, n_init=10)
-    df_total['cluster'] = kmeans.fit_predict(X)
+    df_total['cluster'] = kmeans.fit_predict(X_scaled)
     
     medias = df_total.groupby('cluster')['precio_usd'].mean().sort_values()
     etiquetas = ['Gama Baja', 'Gama Media', 'Gama Alta']
@@ -66,6 +50,13 @@ def clustering_global():
         for t, c in composicion.items():
             print(f"    - {t}: {c}")
 
+    # Con una sola variable (precio), K-Means equivale a cortar la distribución
+    # en tres tramos; se reporta el Silhouette para no sobredimensionar el hallazgo.
+    sil_global = silhouette_score(X_scaled, df_total['cluster'])
+    print(f"\nSilhouette Score (Global): {sil_global:.3f}")
+
 if __name__ == "__main__":
-    clustering_combustion()
+    # Solo el clustering global: la variante de combustión con kilometraje se
+    # eliminó de este archivo; el script canónico de combustión
+    # (precio+cilindrada) es src/analysis/clustering_combustion.py.
     clustering_global()

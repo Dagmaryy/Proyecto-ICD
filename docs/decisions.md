@@ -49,7 +49,7 @@ Este documento registra las decisiones clave tomadas durante el desarrollo del p
 - **Contexto:** De las 21 entidades autorizadas para comercializar vehículos, solo VEDCA publica precios de vehículos completos en 2026.
 - **Decisión:** Utilizar VEDCA como el único punto de comparación formal en el análisis de sobreprecio.
 - **Razón:** Las demás entidades no publican catálogos con precios accesibles; usar precios de prensa de 2025 habría introducido ruido temporal en la comparación.
-- **Consecuencia:** El sobreprecio del 86% (VEDCA-contra-VEDCA) es el dato más sólido del informe. El resto de las entidades se documentan como opacas en la Sección 3.2 y en el Anexo A, sin comparación cuantitativa.
+- **Consecuencia:** El sobreprecio del 38% por modelo (VEDCA 4202/N3, n=10, mediana $1,800 en Revolico frente a $1,300 en tienda) es el dato más sólido del informe. El resto de las entidades se documentan como opacas en la Sección 3.2, sin comparación cuantitativa.
 
 ## Decisión 8: Exclusión de triciclos y vehículos de cuatro ruedas
 
@@ -63,7 +63,7 @@ Este documento registra las decisiones clave tomadas durante el desarrollo del p
 - **Contexto:** Algunos anuncios de Revolico presentaban precios anómalos: valores simbólicos de 1 USD (usados como placeholder para atraer contactos) y valores extremos de hasta 8,500 USD que no correspondían al segmento analizado.
 - **Decisión:** Filtrar los anuncios con precio fuera del rango de $100 a $5,000.
 - **Razón:** Los precios de 1 USD no son precios reales de venta (son estrategias de contacto) y los de 8,500 USD corresponden a vehículos de gama alta que no representan el mercado masivo de vehículos ligeros.
-- **Consecuencia:** Se descartaron 38 registros por inconsistencias, quedando un universo depurado del cual se extrajo la muestra final de 1,200 anuncios.
+- **Consecuencia:** La limpieza descartó 1,965 registros en total (universo bruto de 3,558 anuncios en los listados, 3,265 únicos tras deduplicar); los 38 registros de descartes.json corresponden solo a la última limpieza por inconsistencias, no al total descartado. Del pool clasificado final de 1,300 se extrajo la muestra de 1,200 anuncios.
 
 ## Decisión 10: Uso de plotly para la generación de gráficos
 

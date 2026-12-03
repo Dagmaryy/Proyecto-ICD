@@ -118,7 +118,7 @@ guardar(fig, "04_costo_valor")
 # ---------------------------------------------------------------
 # 5. Cilindradas
 # ---------------------------------------------------------------
-df = pd.DataFrame({"cc": ["125 cc", "150 cc", "200 cc", "250 cc", "175 cc", "50 cc"], "cantidad": [109, 63, 60, 28, 10, 2]})
+df = pd.DataFrame({"cc": ["125 cc", "150 cc", "200 cc", "250 cc", "175 cc", "180 cc", "50 cc"], "cantidad": [109, 63, 60, 28, 7, 3, 2]})
 fig = px.bar(df, x="cc", y="cantidad", text="cantidad", color_discrete_sequence=[AZUL])
 fig.update_traces(textposition="outside", texttemplate="<b>%{text}</b>", marker_line_width=0)
 _layout_base(fig, "Distribución de cilindradas", "El mercado se concentra en motores de 125 cc y 150 cc.", "Fuente: 272 anuncios de motos de combustión.", 440)
@@ -130,10 +130,10 @@ guardar(fig, "05_cilindradas")
 # ---------------------------------------------------------------
 # 6. Bateria
 # ---------------------------------------------------------------
-df = pd.DataFrame({"tipo": ["Litio", "Gel/Plomo"], "cantidad": [323, 109]})
-fig = px.pie(df, values="cantidad", names="tipo", hole=0.58, color_discrete_sequence=[AZUL, GRIS_CLARO])
+df = pd.DataFrame({"tipo": ["Litio", "Gel/Plomo", "LiFePO4"], "cantidad": [323, 109, 13]})
+fig = px.pie(df, values="cantidad", names="tipo", hole=0.58, color_discrete_sequence=[AZUL, GRIS_CLARO, AZUL_MEDIO])
 fig.update_traces(textinfo="value+percent", textfont=dict(size=14), marker=dict(line=dict(color="white", width=2)))
-_layout_base(fig, "Tecnología de batería", "El litio se consolidó como estándar sin sobreprecio significativo.", "Fuente: 432 anuncios que declaran tipo de batería.", 440)
+_layout_base(fig, "Tecnología de batería", "El litio se consolidó como estándar sin sobreprecio significativo.", "Fuente: 445 anuncios que declaran tipo de batería.", 440)
 fig.update_layout(margin=dict(l=40, r=40, t=110, b=80))
 guardar(fig, "06_bateria")
 
@@ -152,10 +152,10 @@ guardar(fig, "07_clustering")
 # ---------------------------------------------------------------
 # 8. Formal vs informal
 # ---------------------------------------------------------------
-df = pd.DataFrame({"canal": ["Formal (VEDCA)", "Informal (Revolico)"], "precio": [1300, 2420]})
+df = pd.DataFrame({"canal": ["Formal (VEDCA)", "Informal (Revolico)"], "precio": [1300, 1800]})  # mismo modelo 4202/N3, n=10, mediana $1,800 (antes $2,420: mediana contaminada de 43 menciones)
 fig = px.bar(df, x="canal", y="precio", text="precio", color="canal", color_discrete_map={"Formal (VEDCA)": AZUL, "Informal (Revolico)": GRIS_OSCURO})
 fig.update_traces(texttemplate="<b>$%{text:,.0f}</b>", textposition="outside", marker_line_width=0)
-_layout_base(fig, "Sobreprecio del mercado informal (VEDCA)", "Precio mediano de la marca VEDCA en cada canal.", "Fuente: VEDCA y 43 anuncios de VEDCA en Revolico.", 460)
+_layout_base(fig, "Sobreprecio del mercado informal (VEDCA)", "Precio mediano del mismo modelo VEDCA 4202 (N3) en cada canal.", "Fuente: elaboración propia a partir de precios de Revolico (n=10 anuncios del modelo 4202/N3) y del canal estatal VEDCA (2026).", 460)
 fig.update_xaxes(title="", showgrid=False)
 fig.update_yaxes(title="Precio mediano (USD)", showgrid=True, gridcolor="#F3F4F6")
 fig.update_layout(showlegend=False)
@@ -191,7 +191,7 @@ df = pd.read_csv(CSV / "entrevistas_factor_principal.csv")
 df = df.sort_values("cantidad", ascending=True)
 fig = px.bar(df, x="cantidad", y="categoria", orientation="h", text="cantidad", color_discrete_sequence=[AZUL])
 fig.update_traces(textposition="outside", marker_line_width=0)
-_layout_base(fig, "Factor principal de compra", "¿Qué pesó más en la decisión? El precio domina (63%).", "Fuente: 30 entrevistas. n=27.", 500)
+_layout_base(fig, "Factor principal de compra", "¿Qué pesó más en la decisión? El precio domina (64,3%).", "Fuente: 30 entrevistas. n=28.", 500)
 fig.update_xaxes(title="Cantidad de menciones", showgrid=True, gridcolor="#F3F4F6", zeroline=False)
 fig.update_yaxes(title="", showgrid=False)
 guardar(fig, "11_factor_compra")

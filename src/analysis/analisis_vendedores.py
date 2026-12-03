@@ -24,7 +24,11 @@ def analizar_vendedores():
     conteo = conteo.sort_values(by='cantidad_anuncios', ascending=False)
     conteo['acumulado'] = conteo['cantidad_anuncios'].cumsum()
     conteo['porcentaje_acumulado'] = conteo['acumulado'] / total_anuncios
-    vendedores_80 = len(conteo[conteo['porcentaje_acumulado'] <= 0.80]) + 1
+    # Primer vendedor cuyo acumulado alcanza el 80%: los vendedores con
+    # acumulado < 0.80 son los que aún no llegan, más 1 (el que cruza el umbral).
+    # La fórmula anterior (<= 0.80) + 1 contaba 342 en vez de 341: si el
+    # vendedor 341 acumula exactamente el 80%, ya es el que cruza el umbral.
+    vendedores_80 = len(conteo[conteo['porcentaje_acumulado'] < 0.80]) + 1
     porcentaje_vendedores_80 = (vendedores_80 / total_vendedores) * 100
     
     # 2. Índice de Gini

@@ -58,13 +58,21 @@ Fecha de acceso: 2026-10-20 / 2026-11-05
 | 44 | Directorio Cubano (SASA Combustión) | https://www.directoriocubano.info/panorama/sasa-anuncia-motos-de-125-cc-a-1490-dolares-precio-pagos-y-donde-comprarlas/ | SASA vende combustión a $1,490 USD (contraste con eléctricas). |
 | 45 | Taller VEDCA (Oficial) | http://www.vedca.cu/ | Dirección del taller oficial en Ave. Independencia, Boyeros. |
 | 46 | Taller E-Motors | https://www.cubisima.com/directorio/anuncio/taller-e--motors-reparacion-de-motos-electricas-y-de-combustion/26561 | Dirección del taller privado en Juan Delgado #224, Diez de Octubre. |
+| 47 | Páginas Amarillas ETECSA | https://pamarillas.cu/ | Directorio telefónico y comercial de ETECSA donde se verificó la dirección de D'fabriK y del servicio posventa VEDCA (noviembre de 2026). |
+| 48 | Mapcarta | https://mapcarta.com/ | Mapa abierto (OpenStreetMap) donde se verificó la ubicación de D'fabriK (noviembre de 2026). |
+| 49 | Autoyas | https://www.autoyas.com/ | Directorio de empresas de automóviles y motocicletas donde se verificó Taller Miller (noviembre de 2026). |
+| 50 | D'fabriK | https://pamarillas.cu/ | Taller privado (Cerro): motos eléctricas, cargadores y reguladores. Verificado en Páginas Amarillas ETECSA, Mapcarta y Telegram del taller (noviembre de 2026). |
+| 51 | Taller Miller | https://www.autoyas.com/ | Taller privado (Cerro): motos eléctricas y diagnóstico de baterías. Verificado en Autoyas y Facebook del taller (noviembre de 2026). |
+| 52 | Talleres Santana y Familia SRL | Redes sociales (sin URL directa documentada) | Taller mencionado en redes sociales, sin dirección postal completa; citado en la nota metodológica de §3.4 (noviembre de 2026). |
+| 53 | Taller de Motos Eléctricas, Triciclos, etc. | Redes sociales (sin URL directa documentada) | Taller mencionado en redes sociales, sin dirección postal completa; citado en la nota metodológica de §3.4 (noviembre de 2026). |
+| 54 | La Fábrica Taller de Motos Eléctricas | Redes sociales (sin URL directa documentada) | Taller mencionado en redes sociales, sin dirección postal completa; citado en la nota metodológica de §3.4 (noviembre de 2026). |
 
 ## C. Fuentes del Canal Informal y Riesgos
 
 | # | Fuente | URL | Aporte al estudio |
 |---|---|---|---|
-| 47 | Revolico | https://www.revolico.com | Plataforma origen de los 1,200 anuncios analizados. |
-| 48 | Revoltillo | https://www.revoltillo.com/motos | Plataforma alternativa de clasificados. |
-| 49 | Cibercuba (Estafa) | https://en.cibercuba.com/noticias/2025-09-07-u1-e208933-s27061-nid310457-cubano-miami-denuncia-estafa-1200-dolares-durante | Evidencia de riesgos (caso de estafa de $1,200 USD). |
+| 55 | Revolico | https://www.revolico.com | Plataforma origen de los 1,200 anuncios analizados. |
+| 56 | Revoltillo | https://www.revoltillo.com/motos | Plataforma alternativa de clasificados. |
+| 57 | Cibercuba (Estafa) | https://en.cibercuba.com/noticias/2025-09-07-u1-e208933-s27061-nid310457-cubano-miami-denuncia-estafa-1200-dolares-durante | Evidencia de riesgos (caso de estafa de $1,200 USD). |
 
 > **Nota metodológica final:** Para el análisis comparativo (P24), se utilizaron los precios del canal formal (VEDCA/CIMEX) frente a la mediana de precios del canal informal (calculada a partir de los 1,200 anuncios de Revolico). Las fuentes exclusivas de vehículos de cuatro ruedas o remolques fueron descartadas para mantener el foco del estudio en motos, bicicletas y patinetes. El listado completo de referencias utilizadas se encuentra en el informe final.
