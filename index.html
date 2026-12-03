@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta name="description" content="¿Cuánto cuesta moverse en La Habana? Análisis de 1.200 anuncios, 30 entrevistas y 49 fuentes: las motos eléctricas tienen un sobreprecio informal del 86% frente a VEDCA."/>
+<meta name="description" content="¿Cuánto cuesta moverse en La Habana? Análisis de 1.200 anuncios, 30 entrevistas y 49 fuentes: las motos eléctricas VEDCA 4202 (N3) tienen un sobreprecio informal del 38% frente a la tienda."/>
 <meta name="theme-color" content="#1F4E79"/>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231F4E79'/><text x='32' y='44' font-family='Georgia' font-size='36' font-weight='bold' text-anchor='middle' fill='%23C89933'>D</text></svg>"/>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="Análisis de Mercado de Vehículos Ligeros en La Habana"/>
-<meta property="og:description" content="El mercado informal no es más barato: se paga un 86% de sobreprecio por la inmediatez. 1.200 anuncios, 30 entrevistas y 49 fuentes lo demuestran."/>
+<meta property="og:description" content="El mercado informal no es más barato: se paga un 38% de sobreprecio por la inmediatez (mismo modelo VEDCA 4202/N3). 1.200 anuncios, 30 entrevistas y 49 fuentes lo demuestran."/>
 <meta property="og:url" content="https://dagmaryy.github.io/Proyecto-ICD/"/>
 <meta property="og:image" content="https://dagmaryy.github.io/Proyecto-ICD/reports/plots/og-cover.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
@@ -241,7 +241,7 @@ footer a { color: var(--dorado-claro); text-underline-offset: 3px; }
 <div class="stat-card"><p class="stat-label">Anuncios</p><p class="stat-value" data-target="1200">1,200</p><p class="stat-detail">300 por categoría</p></div>
 <div class="stat-card"><p class="stat-label">Entrevistas</p><p class="stat-value" data-target="30">30</p><p class="stat-detail">usuarios en La Habana</p></div>
 <div class="stat-card"><p class="stat-label">Fuentes</p><p class="stat-value" data-target="49">49</p><p class="stat-detail">documentales</p></div>
-<div class="stat-card"><p class="stat-label">Sobreprecio informal</p><p class="stat-value" data-sufijo="%" data-target="86">86%</p><p class="stat-detail">vs VEDCA</p></div>
+<div class="stat-card"><p class="stat-label">Sobreprecio informal</p><p class="stat-value" data-sufijo="%" data-target="38">38%</p><p class="stat-detail">vs VEDCA · mismo modelo 4202/N3</p></div>
 </div>
 <div class="pull-quote">
 <p class="pq-text" id="pq-typewriter" data-texto="La preferencia por la movilidad eléctrica no responde a un criterio ambiental, sino a una adaptación racional frente al colapso del transporte público y el costo del combustible.">La preferencia por la movilidad eléctrica no responde a un criterio ambiental, sino a una adaptación racional frente al colapso del transporte público y el costo del combustible.</p>
@@ -249,7 +249,7 @@ footer a { color: var(--dorado-claro); text-underline-offset: 3px; }
 
 <section class="fade-section" id="resumen-ejecutivo"><h2>Resumen Ejecutivo</h2>
 <p>Este estudio presenta un análisis integral del mercado de vehículos ligeros (motos eléctricas, de combustión, bicicletas y patinetes) en La Habana, abordando tanto la oferta del mercado informal como la percepción de los usuarios y el marco regulatorio vigente. Para ello, se empleó una metodología mixta que combinó el análisis masivo de anuncios clasificados, entrevistas en profundidad a usuarios y la revisión de fuentes normativas oficiales. La evidencia empírica se apoya en 1,200 anuncios clasificados, 30 entrevistas en profundidad y 49 fuentes documentales.</p>
-<p>Los hallazgos principales revelan un mercado fuertemente centralizado en los municipios de mayor densidad comercial de la capital, donde la oferta informal domina en volumen. Contra la creencia popular, el estudio demuestra que el mercado informal no ofrece precios más competitivos que el canal formal. Por el contrario, los compradores asumen un sobreprecio significativo, impulsados por la necesidad de inmediatez y la escasez de inventario en las tiendas estatales.</p>
+<p>Los hallazgos principales revelan un mercado fuertemente centralizado en los municipios de mayor densidad comercial de la capital, donde la oferta informal domina en volumen. Contra la creencia popular, el estudio sugiere que el mercado informal no ofrece precios más competitivos que el canal formal. Por el contrario, los compradores asumen un sobreprecio significativo, impulsados por la necesidad de inmediatez, la escasez de inventario en las tiendas estatales, la opacidad documental (el 62.7% de los anuncios no menciona papeles) y la brecha de garantías (15 días frente a 180 días en el canal formal).</p>
 <p>Asimismo, se identificó una profunda brecha entre la normativa estatal, que regula estrictamente los márgenes comerciales y establece incentivos fiscales para la movilidad eléctrica, y la realidad de un mercado informal caracterizado por la falta de garantías y la opacidad documental. Finalmente, el estudio concluye que la adopción masiva de vehículos eléctricos en La Habana no responde a una conciencia ecológica, sino a una estrategia de resiliencia y supervivencia económica de la población frente a la crisis del transporte público y el alto costo de los combustibles fósiles.</p>
 <div class="share-row">
 <button class="share-btn" type="button" onclick="document.body.classList.add('solo-resumen'); window.print();">Descargar resumen (PDF)</button>
@@ -264,23 +264,23 @@ footer a { color: var(--dorado-claro); text-underline-offset: 3px; }
 <h3>1.2. Pipeline Técnico y Fases de Procesamiento</h3>
 <p>Para abordar esta problemática, se empleó una metodología mixta con tres fuentes de información (anuncios, entrevistas y fuentes normativas). Todo el procesamiento técnico se ejecutó en Python estructurado en cuatro fases principales:</p>
 <ul>
-<li><strong>Fase 1 (Scraping en dos etapas):</strong> Extracción automatizada mediante <code>httpx</code> y <code>BeautifulSoup</code>. El proceso constó de una fase de listado (capturando 148 páginas HTML de búsquedas) y una fase de detalle para extraer la información completa de los vehículos (350 detalles de motos y 532 de combustión). Se implementó un sistema de caché local, reintentos automáticos, un límite ético de 150 peticiones por sesión y pausas de 3 segundos (60 segundos ante errores HTTP 429).</li>
-<li><strong>Fase 2 (Limpieza de Datos):</strong> A partir de un universo bruto de 3,329 anuncios, se aplicó un riguroso filtro: deduplicación por título y tokens, normalización de moneda a USD, eliminación de valores atípicos (precios fuera del rango de $100 a $5,000), eliminación de ruido y agrupación en <em>buckets</em> de precios ($50). Tras descartar 38 registros por inconsistencias, el universo quedó depurado y de él se extrajo la muestra final de 1,200 anuncios (300 por categoría).</li>
+<li><strong>Fase 1 (Scraping en dos etapas):</strong> Extracción automatizada mediante <code>httpx</code> y <code>BeautifulSoup</code>. El proceso constó de una fase de listado (capturando 148 páginas HTML de búsquedas) y una fase de detalle para extraer la información completa de los vehículos (350 detalles de motos y 532 de combustión). La fase de detalle documentada cubre solo motos; no hay fase de detalle documentada para bicicletas ni patinetes. Se implementó un sistema de caché local, reintentos automáticos, un límite ético de 150 peticiones por sesión y pausas de 3 segundos (60 segundos ante errores HTTP 429).</li>
+<li><strong>Fase 2 (Limpieza de Datos):</strong> A partir de un universo bruto de 3,558 anuncios en los listados (3,265 únicos tras deduplicar), se aplicó un riguroso filtro: deduplicación por título y tokens, normalización de moneda a USD, eliminación de valores atípicos (precios fuera del rango de $100 a $5,000), eliminación de ruido y agrupación en <em>buckets</em> de precios ($50). La clasificación descartó 1,965 anuncios; los 38 registros de <code>descartes.json</code> corresponden solo a la última limpieza. El pool clasificado final fue de 1,300 anuncios (538 motos, 613 bicis, 149 patinetes), del que se extrajo la muestra final de 1,200 anuncios (300 por categoría). Nota: el pool clasificado documentado de patinetes (149) es inferior a la muestra final de 300 patinetes; esta discrepancia queda pendiente de reconciliación en <code>data/processed/</code>.</li>
 <li><strong>Fase 3 (Enriquecimiento con Regex):</strong> Uso intensivo de expresiones regulares para extraer campos técnicos (motor, voltaje, amperaje, autonomía, peso, etc.) y de estado legal (papeles, factura) desde el texto libre de las descripciones. El enriquecimiento se aplicó exclusivamente sobre los campos nulos, alcanzando una cobertura técnica del 44% al 50% en variables clave.</li>
-<li><strong>Fase 4 (Machine Learning):</strong> Aplicación de estadística descriptiva y del algoritmo K-Means para la segmentación de la oferta. Los datos fueron estandarizados con <code>StandardScaler</code>, fijando una semilla aleatoria (<code>random_state=42</code>) y <code>n_init=10</code>. El modelo se entrenó sobre las 231 motos eléctricas (de 300) que contaban con datos completos de precio, potencia y autonomía.</li>
+<li><strong>Fase 4 (Machine Learning):</strong> Aplicación de estadística descriptiva y del algoritmo K-Means para la segmentación de la oferta. Los datos fueron estandarizados con <code>StandardScaler</code>, fijando una semilla aleatoria (<code>random_state=42</code>) y <code>n_init=10</code>. El modelo se entrenó sobre las 231 motos eléctricas (de 300) que contaban con datos completos de precio, potencia y autonomía. Además de K-Means, se entrenó un modelo Random Forest para predecir el precio de las motos eléctricas a partir de motor, autonomía, voltaje y marca (<code>src/analysis/entrenar_modelo_electricas.py</code>): con las 51 combinaciones únicas de variables, R²=0,812 y MAE=$255 en validación cruzada (métrica honesta, sin duplicados; con duplicados, n=228, R²=0,907 y MAE=$147).</li>
 </ul>
 <h3>1.3. Procesamiento de Entrevistas</h3>
 <p>Paralelamente, las 30 entrevistas de audio fueron transcritas de forma local utilizando el modelo <code>faster-whisper</code> (tamaño <em>medium</em>, ejecutado en CPU con precisión <code>int8</code> y calibrado para español). Posteriormente, los textos fueron procesados con modelos de lenguaje locales (Ollama, <code>qwen2.5:3b</code>) para su estructuración en un archivo JSON. Finalmente, se realizó una validación y anonimización manual de las 30 entrevistas para asegurar la fidelidad de las citas y mitigar cualquier alucinación del modelo.</p>
 <h3>1.4. Trazabilidad y Reproducibilidad</h3>
-<p>Para garantizar la auditoría del estudio, todos los artefactos técnicos se encuentran versionados en el repositorio. Los scripts de extracción están en <code>src/scrapers/</code>, los scripts de análisis en <code>src/analysis/</code> y los datos finales en <code>data/final/</code>. Tras un incidente de hardware, la caché HTML cruda fue recuperada desde un respaldo de seguridad y restaurada en <code>data/raw/web/revolico/</code>, lo que garantiza que el pipeline completo es 100% reproducible a partir de los datos originales.</p>
+<p>Para garantizar la auditoría del estudio, todos los artefactos técnicos se encuentran versionados en el repositorio. Los scripts de extracción están en <code>src/scrapers/</code>, los scripts de análisis en <code>src/analysis/</code> y los datos finales en <code>data/final/</code>. Tras un incidente de hardware, la caché HTML cruda fue recuperada desde un respaldo de seguridad y restaurada en <code>data/raw/web/revolico/</code>, El pipeline es reproducible a partir de los datos originales, salvo las etapas de muestreo de la Fase 2, cuya trazabilidad se está reconciliando (ver §1.2).</p>
 </section>
 
 <section class="fade-section" id="seccion-2"><h2>2. Resultados de la Oferta (Anuncios)</h2>
 <h3>2.1. Precios por tipo de vehículo (Pregunta 2)</h3>
-<p>A partir del análisis de los 1,200 anuncios, se observa una clara jerarquía de precios que estratifica el mercado en dos grandes bloques.</p>
+<p>A partir del análisis de los 1,200 anuncios<sup class="cite"><a href="#ref-6">[6]</a></sup>, se observa una clara jerarquía de precios que estratifica el mercado en dos grandes bloques.</p>
 <p>Por un lado, los <strong>vehículos motorizados de mayor tamaño</strong> dominan la parte alta de la tabla: las <strong>motos eléctricas</strong> presentan el precio mediano más alto (<strong>$2,500 USD</strong>), seguidas de cerca por las <strong>motos de combustión</strong> (<strong>$2,100 USD</strong>). Esta diferencia de apenas $400 USD entre ambas tecnologías sugiere que, en el mercado informal, la elección entre eléctrica y gasolina no está determinada por una gran brecha de precio inicial, sino por los costos operativos (combustible vs. electricidad) y la disponibilidad.</p>
 <p>Por otro lado, se ubica el bloque de la <strong>micromovilidad</strong>, con precios mucho más asequibles: las <strong>bicicletas</strong> (mediana de <strong>$600 USD</strong>) y los <strong>patinetes</strong> (mediana de <strong>$595 USD</strong>).</p>
-<p>Es importante destacar que <strong>estos precios del mercado informal contrastan fuertemente con el canal formal</strong>. Mientras que una moto eléctrica en Revolico cuesta en mediana $2,500 USD, en la tienda estatal VEDCA el modelo de entrada se consigue por <strong>$1,300 USD</strong>. Este diferencial de casi el doble (que se profundizará en la Sección 3.2) demuestra que el mercado informal no es un espacio de "ahorro", sino un espacio de <strong>inmediatez</strong>, donde el comprador paga una prima significativa por no someterse a las listas de espera o la falta de stock del Estado.</p>
+<p>Es importante destacar que <strong>estos precios del mercado informal contrastan fuertemente con el canal formal</strong>. La mediana general en Revolico es de $2,500 USD, pero esa cifra mezcla modelos; la comparación válida, modelo contra modelo, está en la Sección 3.2. Lo que sí muestran estos precios es un mercado de <strong>inmediatez</strong>, donde el comprador paga una prima significativa por no someterse a la disponibilidad limitada o la falta de stock del Estado.</p>
 
 <div class="tool-card-3 chart"  id="herramienta-precio">
   <p class="chart-caption">¿Es un precio justo?</p>
@@ -323,7 +323,7 @@ footer a { color: var(--dorado-claro); text-underline-offset: 3px; }
       $2,500
     </p>
     <p id="nota-modelo" class="tool-note">
-      Estimación lineal ilustrativa calibrada con la mediana de 231 anuncios. No es el modelo del informe (MAE ≈ $255 en validación cruzada).
+      Estimación lineal ilustrativa con coeficientes de regresión OLS sobre 231 anuncios (0,22 $/W y 11,2 $/km). El modelo del informe es un Random Forest (R²=0,812; MAE=$255 en validación cruzada).
     </p>
   </div>
 </div>
@@ -346,23 +346,23 @@ document.addEventListener("DOMContentLoaded", function() {
   var config = {
     electricas: {
       modo: "predictor",
-      var1: { label: "Potencia del motor:", min: 500, max: 5000, step: 100, val: 3000, sufijo: "W", base: 3000, factor: 0.40 },
-      var2: { label: "Autonomía:", min: 40, max: 200, step: 5, val: 120, sufijo: "km", base: 120, factor: 8.5 },
+      var1: { label: "Potencia del motor:", min: 500, max: 5000, step: 100, val: 3000, sufijo: "W", base: 3000, factor: 0.224 },
+      var2: { label: "Autonomía:", min: 40, max: 200, step: 5, val: 120, sufijo: "km", base: 120, factor: 11.20 },
       precioBase: 2500,
       titulo: "Precio estimado por el modelo",
-      nota: "Estimación lineal ilustrativa calibrada con la mediana de 231 anuncios. No es el modelo del informe (MAE ≈ $255 en validación cruzada)."
+      nota: "Estimación lineal ilustrativa con coeficientes de regresión OLS sobre 231 anuncios (0,22 $/W y 11,2 $/km). El modelo del informe es un Random Forest (R²=0,812; MAE=$255 en validación cruzada)."
     },
     patinetes: {
       modo: "predictor",
-      var1: { label: "Potencia del motor:", min: 250, max: 1500, step: 50, val: 500, sufijo: "W", base: 500, factor: 0.60 },
-      var2: { label: "Autonomía:", min: 15, max: 80, step: 5, val: 48, sufijo: "km", base: 48, factor: 4.5 },
+      var1: { label: "Potencia del motor:", min: 250, max: 1500, step: 50, val: 500, sufijo: "W", base: 500, factor: 0.135 },
+      var2: { label: "Autonomía:", min: 15, max: 80, step: 5, val: 48, sufijo: "km", base: 48, factor: 12.62 },
       precioBase: 595,
       titulo: "Precio estimado por el modelo",
       nota: "Estimación lineal ilustrativa a partir de la mediana de patinetes. Úsala solo como orientación."
     },
     combustion: {
       modo: "comparador",
-      var1: { label: "Cilindrada:", min: 50, max: 250, step: 25, val: 150, sufijo: "cc" },
+      var1: { label: "Cilindrada:", min: 50, max: 250, step: 5, val: 150, sufijo: "cc" },
       titulo: "Precio mediano del mercado",
       nota: "Datos reales de 272 anuncios. El precio depende de otros factores no capturados (marca, estado)."
     },
@@ -373,7 +373,7 @@ document.addEventListener("DOMContentLoaded", function() {
       nota: "Estimación lineal ilustrativa. El mercado de bicis está muy atomizado."
     }
   };
-var medianasCombustion = { 50:{p:650,n:2}, 125:{p:1950,n:109}, 150:{p:1979,n:63}, 175:{p:2550,n:10}, 200:{p:2500,n:60}, 250:{p:2600,n:28} };
+var medianasCombustion = { 50:{p:650,n:2}, 125:{p:1950,n:109}, 150:{p:1979,n:63}, 175:{p:2500,n:7}, 180:{p:2800,n:3}, 200:{p:2500,n:60}, 250:{p:2600,n:28} };
 
 function actualizarUI() {
   var tipo = selectVehiculo.value;
@@ -429,7 +429,7 @@ function calcular() {
     precioFinal = medianasCombustion[cc].p;
     nota.textContent = "Mediana de " + medianasCombustion[cc].n + " anuncios de ~" + cc + " cc.";
   } else if (tipo === "bicis") {
-    precioFinal = 600 + ((v1 - 750) * 0.15);
+    precioFinal = 600 + ((v1 - 750) * 0.315);
     if (precioFinal < 430) precioFinal = 430;
   }
 
@@ -455,12 +455,12 @@ actualizarUI();
 <tr><td>Izuki</td><td class="num">17</td><td class="num">$2,800</td></tr>
 <tr><td>Bucatti</td><td class="num">11</td><td class="num">$2,660</td></tr>
 <tr><td>Fly</td><td class="num">11</td><td class="num">$2,500</td></tr>
+<tr><td>Challenger</td><td class="num">11</td><td class="num">$820</td></tr>
 <tr><td>Kvitova</td><td class="num">8</td><td class="num">$1,675</td></tr>
 <tr><td>Maf</td><td class="num">7</td><td class="num">$1,400</td></tr>
-<tr><td>Challenger</td><td class="num">7</td><td class="num">$820</td></tr>
 </tbody>
 </table></div>
-<p>Se observa que, aunque Topmaq lidera en volumen de oferta, Yoazaki ostenta el precio mediano más alto, lo que sugiere una percepción de mayor calidad o exclusividad en el mercado.</p>
+<p>Se observa que, aunque Topmaq lidera en volumen de oferta, Yoazaki ostenta el precio mediano más alto, lo que sugiere una percepción de mayor calidad o exclusividad en el mercado. Ava también tiene 7 anuncios (empate en el décimo puesto con Maf). 31 anuncios de eléctricas no declaran marca y no entran en esta tabla.</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">Top 3 de marcas por tipo de vehículo</figcaption>
@@ -472,7 +472,7 @@ actualizarUI();
 </figure>
 
 <h3>2.3. Distribución geográfica y precios por municipio (Pregunta 4)</h3>
-<p>El análisis geográfico de los 1,200 anuncios revela una fuerte centralización de la oferta en determinados municipios de La Habana. <strong>Centro Habana</strong> lidera con <strong>303 anuncios</strong>, seguido de <strong>Playa</strong> con <strong>217</strong>. Les siguen Diez de Octubre (131), Plaza (128) y Cerro (75). Los municipios periféricos como Regla, Guanabacoa o Cotorro presentan una oferta marginal (menos de 20 anuncios cada uno).</p>
+<p>El análisis geográfico de los 1,200 anuncios revela una fuerte centralización de la oferta en determinados municipios de La Habana. <strong>Centro Habana</strong> lidera con <strong>303 anuncios</strong>, seguido de <strong>Playa</strong> con <strong>217</strong>. Les siguen Diez de Octubre (131), Plaza (128) y Cerro (75). Los municipios periféricos como Regla, Guanabacoa o Cotorro presentan una oferta marginal (20 anuncios o menos cada uno).</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">Distribución geográfica de la oferta</figcaption>
@@ -498,7 +498,7 @@ actualizarUI();
 <thead><tr><th>Categoría</th><th class="num">Potencia (W)</th><th class="num">Voltaje (V)</th><th class="num">Autonomía (km)</th><th class="num">Precio Mediano</th><th class="num">Costo por Vatio</th><th class="num">Costo por Km</th></tr></thead>
 <tbody>
 <tr><td>Motos Eléctricas</td><td class="num">3,000 W</td><td class="num">72 V</td><td class="num">120 km</td><td class="num">$2,500</td><td class="num">$0.83</td><td class="num">$20.83</td></tr>
-<tr><td>Bicicletas</td><td class="num">748 W</td><td class="num">48 V</td><td class="num">55 km</td><td class="num">$600</td><td class="num">$0.80</td><td class="num">$10.91</td></tr>
+<tr><td>Bicicletas</td><td class="num">748,5 W</td><td class="num">48 V</td><td class="num">55 km</td><td class="num">$600</td><td class="num">$0.80</td><td class="num">$10.91</td></tr>
 <tr><td>Patinetes</td><td class="num">500 W</td><td class="num">48 V</td><td class="num">48 km</td><td class="num">$595</td><td class="num">$1.19</td><td class="num">$12.40</td></tr>
 </tbody>
 </table></div>
@@ -586,21 +586,21 @@ actualizarUI();
       }, { displayModeBar: false, responsive: true });
     })();
   </script>
-  <p class="chart-source">Fuente: elaboración propia a partir de anuncios de motos eléctricas en Revolico (septiembre–octubre de 2026).</p>
+  <p class="chart-source">Fuente: elaboración propia a partir de anuncios de vehículos eléctricos en Revolico (septiembre–octubre de 2026).</p>
 </figure>
 
-<p><strong>El impacto de la tecnología de baterías:</strong> El análisis de las tres categorías eléctricas (motos, bicis y patinetes) revela que el mercado ha migrado masivamente hacia la <strong>batería de litio</strong>: 323 anuncios declaran esta tecnología, frente a 109 que declaran gel/plomo. Aunque tradicionalmente el litio era un componente premium, los datos muestran que el precio mediano de los vehículos que montan litio ($800 USD) es casi idéntico al de los que montan gel/plomo ($780 USD). Es decir, el litio se ha convertido en el estándar del mercado informal sin que ello implique un sobreprecio significativo para el comprador. En cuanto a la carga, ambas tecnologías declaran una mediana de 6 horas.</p>
+<p><strong>El impacto de la tecnología de baterías:</strong> El análisis de las tres categorías eléctricas (motos, bicis y patinetes) revela que predomina la <strong>batería de litio</strong>: 323 anuncios declaran esta tecnología, frente a 109 que declaran gel/plomo. Otros 13 anuncios declaran LiFePO4. Aunque tradicionalmente el litio era un componente premium, los datos muestran que el precio mediano de los vehículos que montan litio ($800 USD) es casi idéntico al de los que montan gel/plomo ($780 USD). Es decir, el litio se ha convertido en el estándar del mercado informal sin que ello implique un sobreprecio significativo para el comprador. En cuanto a la carga, el tiempo solo se declara en 42 anuncios (mediana 6 h); de ellos, 11 son de litio (mediana 6 h) y ninguno de gel/plomo, por lo que no hay base para comparar ambas tecnologías.</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">Tecnología de baterías en vehículos eléctricos</figcaption>
   <div id="chart-bateria" style="height:450px; width:100%;"></div>
   <script>
     Plotly.newPlot("chart-bateria", [{
-      labels: ['Litio', 'Gel / Plomo'],
-      values: [323, 109],
+      labels: ['Litio', 'Gel / Plomo', 'LiFePO4'],
+      values: [323, 109, 13],
       type: "pie",
       hole: 0.6,
-      marker: { colors: ["#5689c0", "#8ec3e9"], line: {color: "white", width: 2} },
+      marker: { colors: ["#5689c0", "#8ec3e9", "#B9D3EA"], line: {color: "white", width: 2} },
       textinfo: "label+percent",
       textfont: { size: 14 }
     }], {
@@ -620,13 +620,13 @@ actualizarUI();
   <script>
     (function() {
       Plotly.newPlot("chart-cilindradas", [{
-        x: ['125 cc', '150 cc', '200 cc', '250 cc', '175 cc', '50 cc'],
-        y: [109, 63, 60, 28, 10, 2],
+        x: ['125 cc', '150 cc', '200 cc', '250 cc', '175 cc', '180 cc', '50 cc'],
+        y: [109, 63, 60, 28, 7, 3, 2],
         type: "bar",
-        marker: { color: ['#8ec3e9', '#69b2e1', '#186faf', '#1F4E79', '#5689c0', '#E5E7EB'] },
-        text: ['109', '63', '60', '28', '10', '2'],
+        marker: { color: ['#8ec3e9', '#69b2e1', '#186faf', '#1F4E79', '#5689c0', '#A9C7DE', '#E5E7EB'] },
+        text: ['109', '63', '60', '28', '7', '3', '2'],
         textposition: "outside",
-        customdata: [1950, 1979, 2500, 2600, 2550, 650],
+        customdata: [1950, 1979, 2500, 2600, 2500, 2800, 650],
         hovertemplate: '<b>Motor de %{x}</b><br>Anuncios: %{y}<br>Precio mediano: <b>$%{customdata:,.0f} USD</b><extra></extra>'
       }], {
         paper_bgcolor: "#FFFFFF", plot_bgcolor: "#FFFFFF",
@@ -639,17 +639,17 @@ actualizarUI();
   <p class="chart-source">Fuente: elaboración propia a partir de anuncios de motos de combustión en Revolico (septiembre–octubre de 2026).</p>
 </figure>
 
-<p>Como muestra el gráfico, el mercado se concentra abrumadoramente en motores pequeños y medianos: las cilindradas de 125 cc y 150 cc representan por sí solas casi dos tercios de la oferta (63.2%). A mayor cilindrada, el precio mediano escala, superando los $2,500 USD en los modelos de 200 cc y 250 cc.</p>
+<p>Como muestra el gráfico, el mercado se concentra abrumadoramente en motores pequeños y medianos: las cilindradas de 125 cc y 150 cc representan por sí solas casi dos tercios de la oferta (63.2%). A mayor cilindrada, el precio mediano escala, alcanzando los $2,500 USD en los modelos de 200 cc y $2,600 USD en los de 250 cc.</p>
 <p>Las características medianas generales son:</p>
 <ul>
-<li><strong>Año de Fabricación Mediano:</strong> 2026 (lo que indica una gran presencia de vehículos nuevos o muy recientes).</li>
-<li><strong>Kilometraje Mediano:</strong> 3,000 km.</li>
-<li><strong>Marcas dominantes:</strong> Suzuki (30 anuncios), Lifan (22), Katzu (13), Ava (9) y MT (9).</li>
+<li><strong>Año de Fabricación Mediano:</strong> 2026 (n=41; lo que indica una gran presencia de vehículos nuevos o muy recientes).</li>
+<li><strong>Kilometraje Mediano:</strong> 3,000 km (n=21; solo 21 de 300 anuncios declaran kilometraje, y uno de ellos, un Mishozuki 150 cc, declara 240,280 km, probablemente un error de captura).</li>
+<li><strong>Marcas dominantes:</strong> Suzuki (30 anuncios), Lifan (22), Katzu (14) y Halcón (14), Ava (9) y MT (9). 97 anuncios de combustión no declaran marca y no entran en este conteo.</li>
 </ul>
-<p><strong>Conclusión del análisis técnico:</strong> Mientras que el mercado eléctrico compite por ofrecer más autonomía y vatios al menor precio posible, el mercado de combustión se mantiene dominado por marcas históricas (Suzuki, Lifan) que ofrecen motos de 125cc a 150cc, con año de fabricación reciente y kilometrajes muy bajos (3,000 km). Esto sugiere que el comprador de combustión busca durabilidad mecánica, repuestos fáciles de encontrar y un precio de entrada asequible (alrededor de $1,950 USD), en lugar de eficiencia energética o altas prestaciones.</p>
+<p><strong>Conclusión del análisis técnico:</strong> Mientras que el mercado eléctrico compite por ofrecer más autonomía y vatios al menor precio posible, el mercado de combustión se mantiene dominado por marcas históricas (Suzuki, Lifan) que ofrecen motos de 125cc a 150cc, con año de fabricación reciente y kilometrajes muy bajos (3,000 km, n=21). Esto sugiere que el comprador de combustión busca durabilidad mecánica, repuestos fáciles de encontrar y un precio de entrada asequible (alrededor de $1,950 USD), en lugar de eficiencia energética o altas prestaciones.</p>
 
 <h3>2.5. Formalidad y Logística (Preguntas 7, 8 y 9)</h3>
-<p>Un hallazgo crítico es la falta de información legal. Considerando los 1,200 anuncios en su conjunto, el 83.2% no especifica si el vehículo es nuevo o usado, y el 62.7% no menciona si cuenta con papeles en regla. Al desagregar por categoría, se observa una opacidad transversal y creciente a medida que disminuye el precio del vehículo: el 40.0% de las motos eléctricas no menciona papeles, seguido por el 56.3% de los patinetes, el 69.7% de las motos de combustión y un alarmante 84.7% en el caso de las bicicletas. Esto evidencia que la informalidad y el riesgo legal son mayores en los vehículos de menor costo.</p>
+<p>Un hallazgo crítico es la falta de información legal. Considerando los 1,200 anuncios en su conjunto, el 72.4% no especifica si el vehículo es nuevo o usado (869 de 1,200), y el 62.7% no menciona si cuenta con papeles en regla. Al desagregar por categoría, se observa una opacidad transversal y creciente a medida que disminuye el precio del vehículo: el 40.0% de las motos eléctricas no menciona papeles, seguido por el 56.3% de los patinetes, el 69.7% de las motos de combustión y un alarmante 84.7% en el caso de las bicicletas. Esto evidencia que la informalidad y el riesgo legal son mayores en los vehículos de menor costo.</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">Porcentaje de anuncios que NO mencionan papeles en regla</figcaption>
@@ -673,7 +673,7 @@ actualizarUI();
   <p class="chart-source">Fuente: elaboración propia a partir de 1.200 anuncios de Revolico (septiembre–octubre de 2026).</p>
 </figure>
 
-<p><strong>Estructura de la oferta y concentración de vendedores:</strong> El mercado informal está altamente atomizado. Existen <strong>580 vendedores únicos</strong> para los 1,195 anuncios válidos. Sin embargo, el análisis de concentración revela una estructura de "élite de intermediarios": el <strong>59% de los vendedores (342 personas) concentra el 80% de los anuncios</strong>, mientras que el 41% restante son vendedores casuales que publican muy poco.</p>
+<p><strong>Estructura de la oferta y concentración de vendedores:</strong> El mercado informal está altamente atomizado. Existen <strong>580 vendedores únicos</strong> para los 1,195 anuncios con vendedor identificable (5 se publicaron sin nombre de vendedor). Sin embargo, el análisis de concentración revela una estructura de "élite de intermediarios": el <strong>58.8% de los vendedores (341 personas) concentra el 80% de los anuncios</strong>, mientras que el 41.2% restante son vendedores casuales que publican muy poco.</p>
 <p>El <strong>Índice de Gini calculado es de 0.439</strong>, un valor que indica una desigualdad moderada. Esto se confirma al observar el Top 10 de vendedores: el mayor "reposteador" o revendedor profesional concentra <strong>27 anuncios</strong>, seguido de cerca por otros con 25 y 24 anuncios. Esto demuestra que, aunque no existe un monopolio que controle el mercado, sí hay un grupo de intermediarios profesionales que se dedican a la compraventa recurrente, frente a una mayoría de particulares.</p>
 
 <figure class="chart">
@@ -731,7 +731,7 @@ actualizarUI();
 
 <p><strong>A) Clustering de Motos Eléctricas</strong><br>Sobre las 231 motos eléctricas con datos completos, se identificaron tres segmentos claros (validados con un Silhouette Score de 0.548 y un ANOVA con p-valor &lt; 0.0001):</p>
 <ul>
-<li><strong>Gama Económica (72 anuncios):</strong> Precio promedio de <strong>$1,322 USD</strong>, potencia de <strong>968 W</strong> y autonomía de <strong>70 km</strong>.</li>
+<li><strong>Gama Económica (72 anuncios):</strong> Precio promedio de <strong>$1,322 USD</strong>, potencia de <strong>968 W</strong> y autonomía de <strong>70,9 km</strong>.</li>
 <li><strong>Gama Media (127 anuncios):</strong> Precio promedio de <strong>$2,601 USD</strong>, potencia de <strong>2,728 W</strong> y <strong>121 km</strong> de autonomía.</li>
 <li><strong>Gama Alta (32 anuncios):</strong> Precio promedio de <strong>$3,104 USD</strong>, motores de <strong>4,140 W</strong> y autonomía de <strong>176 km</strong>.</li>
 </ul>
@@ -787,12 +787,12 @@ actualizarUI();
   <p class="chart-source">Fuente: elaboración propia; clustering K-Means sobre 272 motos de combustión con datos completos, a partir de Revolico.</p>
 </figure>
 
-<p><em>Hallazgo interesante:</em> En la Gama Alta de combustión (N=9, muestra reducida que invita a interpretar el resultado como indicativo y no como estimación robusta), el precio se dispara a pesar de tener una cilindrada mediana menor que la Gama Media. Esto sugiere que en este segmento el valor no está determinado únicamente por la potencia del motor, sino por otros factores como la marca (ej. Suzuki), el estado de conservación, o modelos específicos de alta gama o competición.</p>
+<p><em>Hallazgo interesante:</em> En la Gama Alta de combustión (N=9, muestra reducida que invita a interpretar el resultado como indicativo y no como estimación robusta), el precio se dispara a pesar de tener una cilindrada media menor que la Gama Media. Esto sugiere que en este segmento el valor no está determinado únicamente por la potencia del motor, sino por otros factores como la marca (ej. Suzuki), el estado de conservación, o modelos específicos de alta gama o competición.</p>
 
-<p><strong>C) Clustering Global (Todas las verticales)</strong><br>Finalmente, al agrupar los 1,200 anuncios únicamente por su poder adquisitivo (precio), el mercado se estratifica en tres capas perfectamente definidas:</p>
+<p><strong>C) Clustering Global (Todas las verticales)</strong><br>Finalmente, al agrupar los 1,200 anuncios únicamente por su poder adquisitivo (precio), el mercado se estratifica en tres capas bien definidas (con una sola variable —el precio— el método equivale a cortar la distribución en tres tramos):</p>
 <ul>
 <li><strong>Gama Baja - Micromovilidad (649 anuncios):</strong> Precio promedio de <strong>$650 USD</strong>. Compuesta por patinetes (297), bicicletas (292), y algunas motos eléctricas (46) y de combustión (14) de entrada.</li>
-<li><strong>Gama Media (263 anuncios):</strong> Precio promedio de $1,841 USD. Aquí domina la combustión (174 anuncios) y las motos eléctricas (78).</li>
+<li><strong>Gama Media (263 anuncios):</strong> Precio promedio de $1,841 USD. Aquí domina la combustión (174 anuncios) y las motos eléctricas (78), además de 8 bicicletas y 3 patinetes.</li>
 <li><strong>Gama Alta (288 anuncios):</strong> Precio promedio de <strong>$2,711 USD</strong>. Dominada exclusivamente por motos eléctricas (176) y de combustión (112). No hay presencia de bicis ni patinetes.</li>
 </ul>
 
@@ -945,7 +945,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
     resAhorro.style.fontSize = "";
 if (ahorro >= 0) {
-  resAhorro.textContent = "$" + ahorro.toLocaleString("en-US");
+  resAhorro.textContent = "hasta $" + ahorro.toLocaleString("en-US");
+  resAhorro.style.fontSize = "24px";
   resAhorro.style.color = "#186faf";
 } else {
   resAhorro.textContent = "Pierdes $" + Math.abs(ahorro).toLocaleString("en-US");
@@ -962,36 +963,36 @@ if (ahorro >= 0) {
 </script>
 
 <h3>3.2. Entidades autorizadas y opacidad de precios (Preguntas 23 y 24)</h3>
-<p>La Resolución 17/2026 del MINCIN<sup class="cite" id="cita-3"><a href="#ref-3">[3]</a></sup> (Gaceta Oficial No. 65) aprueba la comercialización de vehículos por <strong>21 entidades</strong>: 17 en su apartado primero (IMPEXPORT, MCV Comercial, MULTISERVI, CIMEX, DUNA, SASA, UNEVOL, Tiendas Caribe, TRANSIMPORT, TRADEX, PALCO, MAQUIMPORT, LOGINTER, CONSTRUIMPORT, EISA, AXESS y Agencia Importadora Caribe) y 4 adicionales en apartados específicos: SOLIMPORT (ciclomotores y motocicletas), DIVSE e IMPLUS (del Grupo PALCO, para ciclomotores, motocicletas, triciclos y cuatriciclos) y DIVEP (vehículos de motor, remolques y semirremolques).</p>
+<p>La Resolución 17/2026 del MINCIN<sup class="cite" id="cita-3"><a href="#ref-3">[3]</a></sup> (Gaceta Oficial No. 65) aprueba la comercialización de vehículos por <strong>21 entidades</strong> (conteo según la resolución; pendiente de verificación contra el texto oficial de la Gaceta 65, pues las fuentes secundarias consultadas citan 17): 17 en su apartado primero (IMPEXPORT, MCV Comercial, MULTISERVI, CIMEX, DUNA, SASA, UNEVOL, Tiendas Caribe, TRANSIMPORT, TRADEX, PALCO, MAQUIMPORT, LOGINTER, CONSTRUIMPORT, EISA, AXESS y Agencia Importadora Caribe) y 4 adicionales en apartados específicos: SOLIMPORT (ciclomotores y motocicletas), DIVSE e IMPLUS (del Grupo PALCO, para ciclomotores, motocicletas, triciclos y cuatriciclos) y DIVEP (vehículos de motor, remolques y semirremolques).</p>
 <p>A pesar de este marco legal amplio, la investigación documental reveló que <strong>el canal formal carece de transparencia de precios pública</strong>. La mayoría de estas entidades no publican catálogos web accesibles, lo que dificulta la comparación directa para el consumidor.</p>
-<p>La única oferta con catálogo completo, precio y ficha técnica verificable en el sitio web oficial es la de <strong>VEDCA</strong><sup class="cite" id="cita-5"><a href="#ref-5">[5]</a></sup>. Su catálogo documenta cuando menos los modelos LT-4206 (moto eléctrica), LT-4209 (moto eléctrica), C-400 (triciclo de carga), C-800 (triciclo con cabina) y FB-618-1 (moto infantil), además de bicicletas, patinetas y cuatriciclos. Los precios verificados para 2026 son <strong>$1,300 USD</strong> para el modelo de entrada (4202) y <strong>$2,115 USD</strong> para el modelo superior (4206). Su garantía oficial es de <strong>180 días</strong> para batería y motor, <strong>90 días</strong> para frenos, componentes eléctricos y cargador, y <strong>7 días</strong> para ajustes generales.</p>
-<p><strong>Evidencia empírica del sobreprecio informal:</strong> Para aproximarnos a la brecha real entre ambos canales, se aplicó un filtro sobre los 1,200 anuncios de Revolico para identificar aquellos que mencionaran explícitamente la marca VEDCA. Se encontraron <strong>43 anuncios</strong> ofertando vehículos de esta marca.</p>
-<p>El precio mediano de estos anuncios en el mercado informal fue de <strong>$2,420 USD</strong>. Este valor es significativamente superior al precio del modelo de entrada (4202, $1,300 USD) y también supera al del modelo superior (4206, $2,115 USD).</p>
+<p>La única oferta con catálogo completo, precio y ficha técnica verificable en el sitio web oficial es la de <strong>VEDCA</strong><sup class="cite" id="cita-5"><a href="#ref-5">[5]</a></sup>. Su catálogo documenta cuando menos los modelos LT-4202 (N3, moto eléctrica), LT-4206 (moto eléctrica), LT-4209 (moto eléctrica), C-400 (triciclo de carga), C-800 (triciclo con cabina) y FB-618-1 (moto infantil), además de bicicletas, patinetas y cuatriciclos. Los precios verificados para 2026 son <strong>$1,300 USD</strong> para el modelo de entrada (4202) y <strong>$2,115 USD</strong> para el modelo superior (4206). Su garantía oficial es de <strong>180 días</strong> para batería y motor, <strong>90 días</strong> para frenos, componentes eléctricos y cargador, y <strong>7 días</strong> para ajustes generales.</p>
+<p><strong>Evidencia empírica del sobreprecio informal:</strong> Para aproximarnos a la brecha real entre ambos canales, se comparó el mismo modelo en ambos canales. De los 1,200 anuncios, 27 son vehículos VEDCA reales (mediana $1,900). Comparando el mismo modelo —VEDCA 4202 (N3), n=10, mediana $1,800 en Revolico frente a $1,300 en tienda— el sobreprecio real es del 38%. Del modelo 4206 ($2,115 en tienda) no hay anuncios en la muestra, por lo que su sobreprecio no puede estimarse.</p>
+<p>Las 43 menciones de "VEDCA" en el texto libre de los anuncios incluyen 14 anuncios de combustión que solo listan la marca entre otras y 2 de otras marcas, por lo que no se usan para la comparación.</p>
 <p>A continuación, se presenta una tabla comparativa que contrasta los datos verificados del canal formal frente a los datos extraídos del mercado informal:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Característica</th><th>Canal Formal (VEDCA)</th><th>Canal Informal (Revolico)</th></tr></thead>
 <tbody>
-<tr><td><strong>Precio de entrada</strong></td><td><strong>$1,300 USD</strong> (Modelo 4202)</td><td><strong>$2,420 USD</strong> (Mediana de 43 anuncios VEDCA)</td></tr>
-<tr><td><strong>Precios de gama alta</strong></td><td>$2,115 USD (Modelo 4206)</td><td>Hasta $4,200 USD (Valor máximo en el dataset)</td></tr>
+<tr><td><strong>Precio del mismo modelo (4202/N3)</strong></td><td><strong>$1,300 USD</strong> en tienda</td><td><strong>$1,800 USD</strong> (mediana, n=10 en Revolico)</td></tr>
+<tr><td><strong>Precios de gama alta</strong></td><td>$2,115 USD (Modelo 4206)</td><td>Máximo VEDCA real: $2,600 USD (el máximo del dataset, $4,200, corresponde a otras marcas)</td></tr>
 <tr><td><strong>Disponibilidad</strong></td><td>Limitada por stock estatal (modalidad "llave en mano")</td><td>Inmediata (el anuncio está activo)</td></tr>
 <tr><td><strong>Legalidad (Papeles)</strong></td><td>100% legalizado y facturado</td><td><strong>62.7% no menciona</strong> si tiene papeles</td></tr>
 </tbody>
 </table></div>
 <p>Los compradores pagan esta "prima" no por un mejor producto, sino por la <strong>inmediatez</strong> y la falta de stock en las tiendas estatales, asumiendo además el riesgo legal (sin papeles) y la falta de garantías.</p>
-<p>Esta distribución de la información revela una asimetría estructural: los marketplaces de clasificados (Revolico, iTENCEL) publican precios de forma sistemática y accesible para cualquier usuario con conexión a internet, mientras que el canal formal —con la excepción de VEDCA— no lo hace. La consecuencia es paradójica: el comprador que busca un vehículo encuentra más información de precios en el mercado informal que en el canal que se supone regulado y transparente. Esta asimetría no solo limita el derecho del consumidor a comparar, sino que alimenta indirectamente el mercado informal, donde el comprador prefiere pagar un sobreprecio a cambio de obtener el producto en el acto, sin listas de espera ni catálogos inaccesibles.</p>
-<p>Este diferencial de precio entre canales no se explica por el margen comercial legal: el Decreto 163/2026<sup class="cite"><a href="#ref-1">[1]</a></sup> fija un margen de hasta el <strong>3%</strong> para la comercialización formal, lo que permite a VEDCA ofrecer su modelo 4202 a $1,300 USD. Sin embargo, el mercado informal aplica un margen de intermediación mucho más agresivo, aprovechando la inmediatez y la falta de stock en las tiendas estatales. La diferencia resultante —un sobreprecio del 86% en la comparación VEDCA-contra-VEDCA— no es un fallo de mercado en el sentido clásico, sino el precio que los compradores pagan por acceder al producto en el acto, sin listas de espera ni catálogos inaccesibles.</p>
+<p>Esta distribución de la información revela una asimetría estructural: los marketplaces de clasificados (Revolico, iTENCEL) publican precios de forma sistemática y accesible para cualquier usuario con conexión a internet, mientras que el canal formal —con la excepción de VEDCA— no lo hace. La consecuencia es paradójica: el comprador que busca un vehículo encuentra más información de precios en el mercado informal que en el canal que se supone regulado y transparente. Esta asimetría no solo limita el derecho del consumidor a comparar, sino que alimenta indirectamente el mercado informal, donde el comprador prefiere pagar un sobreprecio a cambio de obtener el producto en el acto, sin depender de la disponibilidad limitada de las tiendas ni de catálogos inaccesibles.</p>
+<p>Este diferencial de precio entre canales no se explica por el margen comercial legal: el Decreto 163/2026<sup class="cite"><a href="#ref-1">[1]</a></sup> fija un margen de hasta el <strong>3%</strong> para la comercialización formal, lo que permite a VEDCA ofrecer su modelo 4202 a $1,300 USD. Sin embargo, el mercado informal aplica un margen de intermediación mucho más agresivo, aprovechando la inmediatez y la falta de stock en las tiendas estatales. La diferencia resultante —un sobreprecio del 38% comparando el mismo modelo (4202/N3)— no es un fallo de mercado en el sentido clásico, sino el precio que los compradores pagan por acceder al producto en el acto, sin depender de la disponibilidad limitada de las tiendas ni de catálogos inaccesibles.</p>
 
 <figure class="chart">
-  <figcaption class="chart-caption">Sobreprecio del mercado informal (VEDCA)</figcaption>
+  <figcaption class="chart-caption">Mismo modelo: VEDCA 4202 (N3)</figcaption>
   <div id="chart-vedca" style="height:450px; width:100%;"></div>
   <script>
     (function() {
       var data = [{
         x: ["Formal (VEDCA)", "Informal (Revolico)"],
-        y: [1300, 2420],
+        y: [1300, 1800],
         type: "bar",
         marker: { color: ["#5689c0", "#186faf"] },
-        text: [1300, 2420],
+        text: [1300, 1800],
         texttemplate: "<b>$%{text:,.0f}</b>",
         textposition: "outside",
         hovertemplate: "%{x}<br>Precio mediano: $%{y:,.0f}<extra></extra>"
@@ -1000,18 +1001,18 @@ if (ahorro >= 0) {
         paper_bgcolor: "#FFFFFF", plot_bgcolor: "#FFFFFF",
         font: { family: "Inter, sans-serif", color: "#333333" },
         margin: { l: 60, r: 40, t: 80, b: 60 }, height: 450, showlegend: false,
-        yaxis: { gridcolor: "#E5E7EB", range: [0, 2800] }
+        yaxis: { gridcolor: "#E5E7EB", range: [0, 2200] }
       };
       Plotly.newPlot("chart-vedca", data, layout, { displayModeBar: false, responsive: true });
     })();
   </script>
-  <p class="chart-source">Fuente: elaboración propia a partir de precios de Revolico y del canal estatal VEDCA (2026).</p>
+  <p class="chart-source">Fuente: elaboración propia a partir de precios de Revolico (n=10 anuncios del modelo 4202/N3) y del canal estatal VEDCA (2026).</p>
 </figure>
 
 <p><strong>Notas metodológicas:</strong></p>
 <ol>
-<li><p><em>Conteo de anuncios VEDCA:</em> los 43 anuncios corresponden a menciones de "VEDCA" en el título o descripción del texto libre. El conteo de 26 reportado en la Sección 2.2 corresponde a los registros donde la marca aparece en el campo estructurado del anuncio. Ambos conteos son consistentes con sus respectivos criterios de extracción.</p></li>
-<li><p><em>Precios de prensa 2025:</em> la prensa independiente reportó en 2025 una oferta de VEDCA 4206 a $2,115 USD y la Moto Diana de CIMEX cerca de $3,000 USD, pero no se pudo verificar el precio actual de estas ofertas en los sitios web oficiales al momento del cierre de este informe.</p></li>
+<li><p><em>Conteo de anuncios VEDCA:</em> los 43 anuncios corresponden a menciones de "VEDCA" en el título o descripción del texto libre, pero incluyen 14 anuncios de combustión que solo listan VEDCA entre otras marcas y 2 de otras marcas; los vehículos VEDCA reales son 27 (campo marca). Por eso la comparación se hace solo con el modelo 4202/N3.</p></li>
+<li><p><em>Precios de prensa 2025:</em> la prensa independiente<sup class="cite"><a href="#ref-7">[7]</a></sup> reportó en 2025 una oferta de VEDCA 4206 a $2,115 USD y la Moto Diana de CIMEX cerca de $3,000 USD, pero no se pudo verificar el precio actual de estas ofertas en los sitios web oficiales al momento del cierre de este informe.</p></li>
 <li><p><em>Verificación directa:</em> al momento del cierre (noviembre 2026), se verificaron directamente los sitios web y canales de Telegram de una muestra de entidades (VEDCA, SASA, CaribeMax, DIVEP, SOLIMPORT). Solo VEDCA mantiene catálogo completo con precios verificables.</p></li>
 </ol>
 
@@ -1067,7 +1068,7 @@ if (ahorro >= 0) {
 
 <h3>3.5. Contexto de Seguridad Vial (Datos ONEI 2025)</h3>
 <p>Para dimensionar el impacto de los vehículos ligeros (motos y bicicletas) en el entorno urbano, se consultó el Anuario Estadístico de Cuba 2025 (Capítulo 13: Transporte y Seguridad Vial) de la ONEI<sup class="cite" id="cita-4"><a href="#ref-4">[4]</a></sup>.</p>
-<p>Aunque el parque automotor de cuatro ruedas sigue siendo el principal involucrado en siniestros, los datos oficiales revelan la vulnerabilidad de los conductores de ciclos (motos y bicicletas). En 2025, las <strong>"violaciones de los conductores de ciclos"</strong> provocaron <strong>31 accidentes</strong>, dejando <strong>5 fallecidos</strong> y <strong>31 lesionados</strong> en todo el país. A nivel macro, La Habana es la provincia con mayor siniestralidad del país (2,590 accidentes en 2025), lo que correlaciona con la alta densidad de vehículos ligeros y la congestión del tráfico. Este contexto refuerza el hallazgo de que el mercado informal opera en un entorno de alto riesgo, no solo legal, sino también físico para los conductores.</p>
+<p>Aunque el parque automotor de cuatro ruedas sigue siendo el principal involucrado en siniestros, los datos oficiales muestran la exposición de los conductores de ciclos (motos y bicicletas). En 2025, las <strong>"violaciones de los conductores de ciclos"</strong> provocaron <strong>31 accidentes</strong>, dejando <strong>5 fallecidos</strong> y <strong>31 lesionados</strong> en todo el país — una categoría causal estrecha (0,4% del total nacional de 7,552 accidentes). A nivel macro, La Habana es la provincia con mayor siniestralidad del país (2,590 accidentes en 2025), lo que coincide con la alta densidad de vehículos ligeros y la congestión del tráfico. Este contexto refuerza el hallazgo de que el mercado informal opera en un entorno de alto riesgo, no solo legal, sino también físico para los conductores.</p>
 </section>
 
 <section class="fade-section" id="seccion-4"><h2>4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)</h2>
@@ -1076,7 +1077,7 @@ if (ahorro >= 0) {
   <p class="chart-caption">El ADN del comprador habanero</p>
 
   <p class="tool-intro">
-    Compara tus decisiones con los datos reales de las 30 entrevistas de este estudio. El test evalúa 10 variables del perfil del comprador.
+    Compara tus decisiones con los datos reales de las 30 entrevistas de este estudio. El test evalúa 10 variables del perfil del comprador. La edad típica es la banda de 18–24 años (mediana de la muestra: 20 años).
   </p>
 
   <div class="tool-stack">
@@ -1084,8 +1085,8 @@ if (ahorro >= 0) {
     <!-- 1. EDAD Y 2. PRESUPUESTO -->
     <div class="tool-grid">
       <div>
-        <label for="esp-edad" class="tool-label-sm">1. Tu edad: <span id="esp-val-edad" class="tool-accent">27</span> años</label>
-        <input type="range" id="esp-edad" min="16" max="65" value="27" class="tool-range">
+        <label for="esp-edad" class="tool-label-sm">1. Tu edad: <span id="esp-val-edad" class="tool-accent">20</span> años</label>
+        <input type="range" id="esp-edad" min="16" max="65" value="20" class="tool-range">
       </div>
       <div>
         <label for="esp-precio" class="tool-label-sm">2. Presupuesto: <span id="esp-val-precio" class="tool-accent">$1,400</span></label>
@@ -1225,8 +1226,8 @@ function calcularEspejo() {
   var respondidas = 2; // los 2 sliders siempre cuentan
   var comentarios = [];
 
-  // 1. Edad
-  if (edad >= 22 && edad <= 32) { match += 10; comentarios.push("tu edad"); }
+  // 1. Edad (banda 18-24 años: cubre el 55% de la muestra; mediana 20 años)
+  if (edad >= 18 && edad <= 24) { match += 10; comentarios.push("tu edad"); }
   // 2. Presupuesto
   if (precio >= 1000 && precio <= 1800) { match += 10; comentarios.push("tu presupuesto"); }
 
@@ -1277,22 +1278,22 @@ inputs.forEach(function(input) {
 calcularEspejo();
 });
 </script>
-<p>A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil.</p>
+<p>A partir del análisis de las 30 entrevistas<sup class="cite"><a href="#ref-8">[8]</a></sup> realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil.</p>
 <h3>4.1. Perfil demográfico y ubicación (P11)</h3>
-<p>El usuario típico de este mercado es una persona joven, con una <strong>edad promedio de 27 años</strong>, aunque el rango etario es bastante amplio, abarcando desde estudiantes de 16 años hasta profesionales de 63 años. En cuanto a la distribución geográfica, la muestra se concentró principalmente en <strong>Habana del Este (8 entrevistados)</strong>, seguido de <strong>Arroyo Naranjo (4) y Playa (4)</strong>. Les siguen Diez de Octubre, Marianao y Guanabacoa, con 3 entrevistados cada uno. Predominan los estudiantes universitarios y los trabajadores por cuenta propia (barberos, cocineros, entre otros oficios), así como profesores universitarios.</p>
+<p>El usuario típico de este mercado es una persona joven, con una <strong>edad promedio de 27 años (mediana 20; n=29)</strong>, aunque el rango etario es bastante amplio, abarcando desde estudiantes de 16 años hasta profesionales de 63 años. En cuanto a la distribución geográfica, la muestra se concentró principalmente en <strong>Habana del Este (8 entrevistados)</strong>, seguido de <strong>Arroyo Naranjo (4) y Playa (4)</strong>. Les siguen Diez de Octubre, Marianao y Guanabacoa, con 3 entrevistados cada uno. Predominan los estudiantes universitarios y los trabajadores por cuenta propia (barberos, cocineros, entre otros oficios), así como profesores universitarios.</p>
 <blockquote><p>«Vendo materiales y eso de la construcción. Estudio también.» (E20)</p></blockquote>
 <blockquote><p>«Soy especialista de calidad de una empresa y auditora de sistemas de gestión.» (E10)</p></blockquote>
 <h3>4.2. Uso y Contexto (P12)</h3>
 <p>El uso del vehículo es fundamentalmente un <strong>transporte personal (26 de 30 entrevistados)</strong>. Los usuarios lo utilizan para trasladarse a sus centros de estudio o trabajo, hacer mandados y visitar amistades. Solo un pequeño grupo de <strong>4 entrevistados (13.3%)</strong> declaró utilizar el vehículo para fines comerciales, específicamente para servicios de mensajería o entregas, compaginándolo con sus actividades principales.</p>
 <blockquote><p>«Puede ser para moverte y resolver tu problema, o es como un hobby. Me gusta hacer carreras de motos y eso.» (E20)</p></blockquote>
 <h3>4.3. Compra y Precio (P13, P14 y P15)</h3>
-<p>El precio mediano pagado por los entrevistados fue de $1,400 USD, con un promedio de $1,363 USD. Es importante destacar que casi la totalidad de las transacciones se realizaron en dólares estadounidenses (28 de 30), con casos aislados en CUP o EUR.</p>
+<p>El precio mediano pagado por los entrevistados fue de $1,400 USD, con un promedio de $1,370 USD. Es importante destacar que casi la totalidad de las transacciones se realizaron en dólares estadounidenses (28 de 30), con casos aislados en CUP o EUR. Un entrevistado pagó 1,200 EUR, convertidos a USD al tipo aproximado de 1,16 para el cálculo de la media.</p>
 <p>La mayoría de las compras se realizaron a través de intermediarios, importadores particulares o conocidos, y muchos de los vehículos fueron traídos del extranjero (Centroamérica, Estados Unidos, China) por familiares o amigos. Los usuarios destacan que elegir la moto eléctrica les permitió acceder a un vehículo más económico que las motos de combustión, sin necesidad de lidiar con los altos precios de la gasolina.</p>
 <blockquote><p>«Por una firma, una firma china que hay en Cuba, y a través de ellos hicimos contrato.» (E10)</p></blockquote>
 <blockquote><p>«Me la consiguió una amistad en Venezuela, porque aquí en Cuba no se importa ni se vende.» (E17)</p></blockquote>
-<p>Al indagar por qué eligieron ese canal específico de compra, <strong>el precio más barato (5 de 17 respuestas, 29.4%) y la confianza/recomendación (4, 23.5%) son las razones principales</strong>, seguidas de la disponibilidad o exclusividad del modelo (4, 23.5%) y la existencia de familiares o conocidos que se dedican a la venta (3, 17.6%). Un caso adicional mencionó el menor costo de envío como factor. Estos resultados refuerzan el argumento de que el canal informal no se elige solo por necesidad, sino también por una evaluación racional de costo, confianza y acceso: los compradores no perciben el canal informal como una opción "de último recurso", sino como un mercado con sus propias reglas de confianza interpersonal.</p>
+<p>Al indagar por qué eligieron ese canal específico de compra, <strong>el precio más barato (5 de 18 respuestas, 27.8%) y la confianza/recomendación (4, 22.2%) son las razones principales</strong>, seguidas de la disponibilidad o exclusividad del modelo (3, 16.7%), otras razones (3, 16.7%, entre ellas dos respuestas sobre anuncios y una no especificada) y la existencia de familiares o conocidos que se dedican a la venta (2, 11.1%). Un caso adicional mencionó el menor costo de envío como factor. Estos resultados refuerzan el argumento de que el canal informal no se elige solo por necesidad, sino también por una evaluación racional de costo, confianza y acceso: los compradores no perciben el canal informal como una opción "de último recurso", sino como un mercado con sus propias reglas de confianza interpersonal.</p>
 <blockquote><p>«Me la mandaron de afuera. Porque tenía familiares y una amistad aquí que conocía a esa gente que las vendían.» (E22)</p></blockquote>
-<p>Al preguntar qué factor pesó más en la decisión de compra, el <strong>precio aparece como el factor dominante</strong>: 17 de 27 entrevistados que respondieron (63.0%) lo mencionaron, solo o combinado con otro. La autonomía le sigue con 12 menciones (44.4%), y en tercer lugar aparecen el motor/potencia (3) y la marca/confiabilidad (2). Ocho entrevistados mencionaron explícitamente la combinación precio-autonomía como el binomio decisivo. Este resultado cuantifica lo que las entrevistas ya sugerían cualitativamente: la compra de un vehículo ligero en La Habana es, ante todo, una decisión económica. Pero el "precio" que pesa en la decisión no es solo el de adquisición: es también el costo de operación de la alternativa. La gasolina, en el contexto cubano, hace inviable económicamente la moto de combustión para amplios sectores:</p>
+<p>Al preguntar qué factor pesó más en la decisión de compra, el <strong>precio aparece como el factor dominante</strong>: 18 de 28 entrevistados que respondieron (64.3%) lo mencionaron, solo o combinado con otro. La autonomía le sigue con 12 menciones (42.9%), y en tercer lugar aparecen el motor/potencia (3) y la marca/confiabilidad (2). Seis entrevistados mencionaron explícitamente la combinación precio-autonomía como el binomio decisivo. Este resultado cuantifica lo que las entrevistas ya sugerían cualitativamente: la compra de un vehículo ligero en La Habana es, ante todo, una decisión económica. Pero el "precio" que pesa en la decisión no es solo el de adquisición: es también el costo de operación de la alternativa. La gasolina, en el contexto cubano, hace inviable económicamente la moto de combustión para amplios sectores:</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">¿Qué factor pesó más en la decisión de compra?</figcaption>
@@ -1300,30 +1301,31 @@ calcularEspejo();
   <script>
       (function() {
       Plotly.newPlot("chart-compra", [{
-        labels: ['Precio', 'Autonomía', 'Motor / Potencia', 'Marca / Confiabilidad'],
-        values: [63.0, 44.4, 11.1, 7.4],
-        type: "pie",
-        marker: { colors: ["#186faf", "#5689c0", "#69b2e1", "#E5E7EB"], line: { color: "white", width: 2 } },
-        text: ['63.0%', '44.4%', '11.1%', '7.4%'],
-        textinfo: "label+text",
-        textfont: { size: 14 },
-        hovertemplate: '<b>%{label}</b><br>Lo mencionó el %{value}% de los entrevistados<extra></extra>'
+        x: [64.3, 42.9, 10.7, 7.1],
+        y: ['Precio', 'Autonomía', 'Motor / Potencia', 'Marca / Confiabilidad'],
+        type: "bar",
+        orientation: "h",
+        marker: { color: ["#186faf", "#5689c0", "#69b2e1", "#8ec3e9"] },
+        text: ['64.3%', '42.9%', '10.7%', '7.1%'],
+        textposition: "outside",
+        hovertemplate: '<b>%{y}</b><br>Lo mencionó el %{x}% de los entrevistados<extra></extra>'
       }], {
         paper_bgcolor: "#FFFFFF", plot_bgcolor: "#FFFFFF",
         font: { family: "Inter, sans-serif", color: "#333333" },
-        margin: { l: 40, r: 40, t: 40, b: 40 }, height: 400, showlegend: false
+        margin: { l: 150, r: 60, t: 40, b: 40 }, height: 400, showlegend: false,
+        xaxis: { gridcolor: "#E5E7EB", range: [0, 75] }
       }, { displayModeBar: false, responsive: true });
     })();
   </script>
-  <p class="tool-note">Nota: era una pregunta de respuesta múltiple, por eso los porcentajes son sobre los entrevistados y suman más de 100%. El pastel reparte el total de menciones.</p>
+  <p class="tool-note">Nota: era una pregunta de respuesta múltiple, por eso los porcentajes son sobre los 28 entrevistados que respondieron y suman más de 100%.</p>
   <p class="chart-source">Fuente: entrevistas a 30 usuarios de vehículos ligeros en La Habana (2026).</p>
 </figure>
 
-<blockquote><p>«Un litro de combustible cuesta 2.5 dólares. Si gastas 2 litros a la semana, son 5 dólares. En un mes son 25 dólares en transporte. Un gasto que supera el salario de un profesor.» (E13)</p></blockquote>
+<blockquote><p>«Un litro de combustible cuesta 2.5 dólares. Si gastas 2 litros a la semana, son 5 dólares. En un mes son 25 dólares [sic] en transporte. Un gasto que supera el salario de un profesor.» (E13)</p></blockquote>
 <blockquote><p>«A través de la tarjeta clásica en los cupés que te facilita el Estado, solo hay que tener dinero en la tarjeta. Más difícil es tener dinero en la tarjeta.» (E17)</p></blockquote>
 <p>Cabe señalar que la mediana pagada por los entrevistados ($1,400 USD) es inferior a la mediana del mercado informal de motos eléctricas reportada en la Sección 2.1 ($2,500 USD). Esta diferencia no debe interpretarse como una contradicción, pero si como el resultado de tres factores que operan simultáneamente y que el estudio no permite desagregar con la evidencia disponible:</p>
 <ol>
-<li>Una dimensión temporal: la mayoría de los entrevistados adquirió su vehículo hace uno o más años, cuando los precios eran inferiores a los actuales.</li>
+<li>Una dimensión temporal: es plausible que muchos entrevistados compraran hace uno o más años (no se recogió la fecha de compra en las entrevistas), cuando los precios podrían haber sido inferiores a los actuales.</li>
 <li>Una dimensión de selección del consumidor: la mediana de la oferta refleja los precios pedidos en el mercado, mientras que la mediana pagada refleja las decisiones efectivas de compra, que pueden concentrarse en la parte baja de la distribución por preferencia o restricción presupuestaria.</li>
 <li>Una dimensión de canal: muchos entrevistados compraron a importadores directos, familiares o conocidos, sin la prima de intermediación que aplican los revendedores profesionales en Revolico. Adicionalmente, debe recordarse que los $2,500 USD de la Sección 2.1 corresponden a precios pedidos, no a precios de cierre, por lo que la brecha real entre oferta y transacción es probablemente menor. La muestra cualitativa de 30 entrevistas no permite desagregar estos factores, pero sí evidencia que el precio efectivamente pagado por los usuarios es consistentemente inferior al precio pedido en el mercado.</li>
 </ol>
@@ -1331,8 +1333,8 @@ calcularEspejo();
 <p>La crisis energética es un factor determinante en la experiencia del usuario. <strong>El 50% de los entrevistados (15 de 30) afirmó haber tenido problemas para cargar sus vehículos durante los apagones</strong>. Para mitigar esto, los usuarios han desarrollado estrategias como cargar las baterías extraíbles en el trabajo (ej. universidades) o cargar en casas de familiares en zonas con menor afectación.</p>
 <blockquote><p>«La batería es extraíble y se puede cargar fuera. Últimamente vengo para la universidad, saco la batería y la pongo a cargar aquí mismo, para garantizar que si por las noches se va la luz en mi casa, la vuelvo a cargar y la termino.» (E13)</p></blockquote>
 <blockquote><p>«Ahora ya hay estaciones que se llaman solineras, que son paneles solares y tienen puestas sus estaciones de carga para uno cargar.» (E2)</p></blockquote>
-<p>Respecto al rendimiento, <strong>7 de los 16 entrevistados que respondieron (43.8%) reportaron que la autonomía real ha disminuido con el tiempo</strong>, debido al desgaste natural de las celdas de la batería (especialmente en modelos con más de 3 años de uso).</p>
-<p>La frecuencia de carga revela una dependencia eléctrica intensiva: <strong>8 de los 20 entrevistados que respondieron (40%) cargan su vehículo a diario</strong>, y varios de ellos condicionan explícitamente esa rutina a la disponibilidad de corriente ("diaria, cuando hay corriente", "diaria mientras haya electricidad"). Un 25% adicional lo hace según el nivel de carga (cuando baja a una o dos rayitas), un 20% en otras frecuencias variables, y solo un 10% carga una vez por semana o menos. Esta frecuencia diaria, combinada con la crisis energética documentada en el párrafo siguiente, explica por qué los apagones se convierten en un problema operativo cotidiano y no en una molestia ocasional.</p>
+<p>Respecto al rendimiento, <strong>7 de los 15 entrevistados con respuesta válida (46.7%) reportaron que la autonomía real ha disminuido con el tiempo</strong>, debido al desgaste natural de las celdas de la batería (especialmente en modelos con más de 3 años de uso).</p>
+<p>La frecuencia de carga revela una dependencia eléctrica intensiva: <strong>8 de los 20 entrevistados que respondieron (40%) cargan su vehículo a diario</strong>, y varios de ellos condicionan explícitamente esa rutina a la disponibilidad de corriente ("diaria, cuando hay corriente", "diaria mientras haya electricidad"). Además, 5 lo hacen según el nivel de carga (25%), 4 en otras frecuencias variables (20%), 2 una vez por semana o menos (10%) y 1 cada 2–4 días (5%). Esta frecuencia diaria, combinada con la crisis energética documentada en el párrafo siguiente, explica por qué los apagones se convierten en un problema operativo cotidiano y no en una molestia ocasional.</p>
 
 <figure class="chart">
   <figcaption class="chart-caption">Frecuencia de carga de los vehículos eléctricos</figcaption>
@@ -1340,7 +1342,7 @@ calcularEspejo();
   <script>
     Plotly.newPlot("chart-frecuencia", [{
       x: [8, 5, 4, 2, 1],
-      y: ['Diario', 'Según nivel', 'Variable', 'Semanal', 'No especificado'],
+      y: ['Diario', 'Según nivel', 'Variable', 'Semanal', 'Cada 2–4 días'],
       type: "bar",
       orientation: "h",
       marker: { color: ["#186faf", "#5689c0", "#69b2e1", "#8ec3e9", "#E5E7EB"] },
@@ -1358,10 +1360,10 @@ calcularEspejo();
 </figure>
 
 <blockquote><p>«La cargo en mi casa para que cargue al 100%. La moto se demora de 6 a 7 horas para cargar. Y trato de cargarla cuando le queda una raíz de carga.» (E15)</p></blockquote>
-<p>Respecto a los fallos técnicos, <strong>11 de los 26 entrevistados que respondieron (42.3%) reportaron al menos un problema desde la compra</strong> , mientras que 15 (57.7%) declararon no haber tenido fallos o solo mantenimiento normal. Entre quienes reportaron fallos, las categorías más frecuentes son tres, con 3 casos cada una: problemas de batería (desbalanceo de celdas, cambio prematuro, batería dañada), fallos del sistema eléctrico/controlador (caja reguladora, pantalla, acelerador), y fallos mecánicos menores (bujías, cable de freno, pinchazos). Esta distribución es consistente con las fallas más comunes que reportan los talleres de la Sección 3.4 (desgaste de baterías, frenos y controladores), y refuerza la hipótesis de que el mantenimiento del sistema eléctrico —no el motor— es el principal costo de operación del vehículo eléctrico.</p>
+<p>Respecto a los fallos técnicos, <strong>11 de los 26 entrevistados que respondieron (42.3%) reportaron al menos un problema desde la compra</strong> , mientras que 15 (57.7%) declararon no haber tenido fallos o solo mantenimiento normal. Entre quienes reportaron fallos, las categorías más frecuentes son tres, con 3 casos cada una: problemas de batería (desbalanceo de celdas, cambio prematuro, batería dañada), fallos del sistema eléctrico/controlador (caja reguladora, pantalla, acelerador), y fallos mecánicos menores (bujías, cable de freno, pinchazos); y 2 casos más sin clasificar (un gasto no especificado y daños mecánicos por accidente). Esta distribución es consistente con las fallas más comunes que reportan los talleres de la Sección 3.4 (desgaste de baterías, frenos y controladores), y refuerza la hipótesis de que el mantenimiento del sistema eléctrico —no el motor— es el principal costo de operación del vehículo eléctrico.</p>
 <blockquote><p>«El problema más grave fue cuando se me dañó la batería. Después de unos tres años y pico de uso. Y estuvo como un año detenida la moto guardada en mi casa hasta que le pude comprar otra batería. Porque la batería cuesta bastante caro.» (E18)</p></blockquote>
 <h3>4.5. Legalidad y Seguridad</h3>
-<p>Existe una alta prevalencia de operación al margen de la normativa. <strong>16 de los 30 entrevistados afirmaron no tener licencia de conducción</strong>. Muchos justifican esto comprando modelos clasificados como "bicimotos" (con pedales, aunque los quiten después) para evadir la necesidad legal de licencia.</p>
+<p>Existe una alta prevalencia de operación al margen de la normativa. <strong>16 de los 30 entrevistados (53%) afirman no tener licencia de conducción</strong>; sumando quienes tienen solo permiso, licencia en trámite o circulan en bicimoto sin licencia, entre 18 y 20 de 30 (60–67%) operan sin licencia de conducción de moto. Solo 8 de 30 (27%) tienen licencia. Muchos justifican esto comprando modelos clasificados como "bicimotos" (con pedales, aunque los quiten después) para evadir la necesidad legal de licencia.</p>
 <blockquote><p>«Porque tiene pedales y eso. Los pedales se los quité. No me gustan. Son incómodos para mí. Entonces se los quité. Los tengo guardados por si algún día la vendo. Se los puedo poner porque vinieron con ellos.» (E23)</p></blockquote>
 <p>Para proteger sus vehículos, los métodos más comunes son el uso de <strong>candados, alarmas (algunas con GPS) y guardarlos dentro de sus casas o garajes</strong>, dado el alto índice de robos que mencionan en las entrevistas.</p>
 <blockquote><p>«Un candado, una alarma, GPS. La alarma ya se le rompió, tengo que repararla. Pero uso un candado. GPS no uso. Le pongo una capa para proteger la lluvia. La guardo dentro de mi casa.» (E18)</p></blockquote>
@@ -1404,14 +1406,14 @@ calcularEspejo();
 <p>Este estudio presenta las siguientes limitaciones metodológicas:</p>
 <ol>
 <li><strong>Incidente de disco y recuperación forense:</strong> Un fallo crítico en la partición del sistema operativo (Linux) durante el desarrollo obligó a detener el proyecto. Utilizando la herramienta forense TestDisk, se logró rescatar exitosamente el 100% de los 1,200 JSONs procesados, las transcripciones y los scripts. La caché HTML cruda fue recuperada desde un respaldo externo y reinsertada en el proyecto, garantizando la reproducibilidad. La única pérdida material fue la base de datos de la herramienta OpenCode, aunque el trabajo quedó documentado en registros forenses.</li>
-<li><strong>Informalidad del mercado:</strong> El alto porcentaje de nulos en los campos de "estado" (83.2%) y "papeles" (62.7%) impidió generar un análisis concluyente sobre la legalidad y condición de los vehículos.</li>
+<li><strong>Informalidad del mercado:</strong> El alto porcentaje de nulos en los campos de "estado" (72.4%) y "papeles" (62.7%) impidió generar un análisis concluyente sobre la legalidad y condición de los vehículos.</li>
 <li><strong>Filtrado de fuentes normativas:</strong> Las 49 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos.</li>
 <li><strong>Cobertura del canal informal:</strong> La muestra se limita a los anuncios publicados en la plataforma Revolico. El mercado informal también opera a través de canales cerrados (Telegram, WhatsApp) que no fueron capturados.</li>
 <li><strong>Sesgo temporal:</strong> Los precios reflejan una "instantánea" del mercado en septiembre-octubre de 2026, no una evolución histórica a largo plazo.</li>
 <li><strong>Precios pedidos vs. transacciones:</strong> El estudio analiza los precios publicados (pedidos), no los precios de cierre finales de las negociaciones, los cuales suelen ser menores.</li>
 <li><strong>Validación de Clústeres:</strong> Aunque se aplicaron pruebas estadísticas (Silhouette y ANOVA) que validaron la separación de los grupos, el clustering se realizó sobre una muestra de 231 motos (las que tenían datos completos), lo que representa el 77% de la categoría.</li>
-<li><strong>Muestra de entrevistas no probabilística:</strong> Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 53% sin licencia) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales.</li>
-<li><strong>Subrepresentación del universo importado:</strong> Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Fuentes oficiales<sup class="cite"><a href="#ref-4">[4]</a></sup> reportan 19,443 motos eléctricas importadas, lo que da una idea de la escala del mercado que subyace a los anuncios analizados.</li>
+<li><strong>Muestra de entrevistas no probabilística:</strong> Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 60–67% sin licencia —53% explícito—) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales.</li>
+<li><strong>Subrepresentación del universo importado:</strong> Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Cubadebate (a partir de Granma)<sup class="cite"><a href="#ref-7">[7]</a></sup> reporta 19,443 ciclomotores y motocicletas eléctricas importados directamente por personas naturales como equipaje no acompañado o envío, al cierre de junio de 2026, lo que da una idea de la escala del mercado que subyace a los anuncios analizados.</li>
 <li><strong>Canal formal sin entrevistas primarias:</strong> Aunque el diseño original contemplaba entrevistas a stakeholders (tiendas, importadoras, talleres), el acceso a estos actores no fue posible en el marco del estudio. La caracterización del canal formal se construyó exclusivamente a partir de fuentes documentales y sitios web oficiales, lo que limita la triangulación de la información de precios y procesos internos.</li>
 </ol>
 </section>
@@ -1443,8 +1445,8 @@ calcularEspejo();
 </section>
 <section class="fade-section" id="seccion-7"><h2>7. Conclusiones</h2>
 <p>El mercado de vehículos ligeros en La Habana se caracteriza por una alta informalidad, una fuerte concentración geográfica en los municipios de Centro Habana y Playa, y un sobreprecio significativo en el canal informal frente al formal. El análisis de clustering validó estadísticamente una estratificación del mercado en tres gamas bien diferenciadas: una gama baja de micromovilidad (649 anuncios, ~$650 USD de media), una gama media dominada por motos de combustión (263 anuncios, ~$1,841 USD) y una gama alta de motos eléctricas y de combustión (288 anuncios, ~$2,711 USD). Esta estratificación confirma que el mercado informal no es homogéneo, sino que opera en ecosistemas de precios claramente separados.</p>
-<p>A pesar de las flexibilizaciones legales del Decreto 163/2026 (que permiten importar hasta dos motos y ofrecen incentivos fiscales), el mercado informal (Revolico) sigue dominando el volumen de oferta. Los compradores asumen un sobreprecio que puede llegar al 86% frente al precio de tienda y el riesgo legal (el 62.7% de los anuncios no menciona papeles), impulsados por la inmediatez y la escasez de inventario estatal.</p>
-<p>El perfil del consumidor refuerza esta interpretación: la mayoría de los usuarios entrevistados son jóvenes (edad promedio de 27 años) que usan el vehículo como transporte personal, y el 80% prefiere la moto eléctrica sobre la de combustión por razones estrictamente económicas. Al mismo tiempo, el 53% opera sin licencia de conducción y el 50% ha tenido problemas para cargar sus vehículos durante los apagones, lo que evidencia que la adopción masiva de la movilidad eléctrica no responde a una conciencia ecológica, sino a una estrategia de resiliencia y supervivencia económica.</p>
+<p>A pesar de las flexibilizaciones legales del Decreto 163/2026 (que permiten importar hasta dos motos y ofrecen incentivos fiscales), el mercado informal (Revolico) sigue dominando el volumen de oferta. Los compradores asumen un sobreprecio del 38% comparando el mismo modelo (VEDCA 4202/N3, mediana $1,800 vs $1,300 en tienda) y el riesgo legal (el 62.7% de los anuncios no menciona papeles), impulsados por la inmediatez y la escasez de inventario estatal.</p>
+<p>El perfil del consumidor refuerza esta interpretación: la mayoría de los usuarios entrevistados son jóvenes (edad promedio de 27 años, mediana 20; n=29) que usan el vehículo como transporte personal, y el 80% prefiere la moto eléctrica sobre la de combustión por razones estrictamente económicas. Al mismo tiempo, entre el 60% y el 67% opera sin licencia de conducción (53% explícito) y el 50% ha tenido problemas para cargar sus vehículos durante los apagones, lo que evidencia que la adopción masiva de la movilidad eléctrica no responde a una conciencia ecológica, sino a una estrategia de resiliencia y supervivencia económica.</p>
 <p>Finalmente, la opacidad del propio canal formal (la mayoría de las entidades autorizadas no publica precios accesibles) y la falta de una infraestructura de carga adecuada (evidenciada por los apagones) son los principales desafíos que enfrenta este mercado en su camino hacia la formalización y la sostenibilidad.</p>
 </section>
 </main>
