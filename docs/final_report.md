@@ -267,12 +267,16 @@ Según la información oficial de VEDCA, el proceso de compra opera bajo la moda
 
 ### 3.5. Contexto de Seguridad Vial (Datos ONEI 2025)
 
-Para dimensionar el impacto de los vehículos ligeros (motos y bicicletas) en el entorno urbano, se consultó el Anuario Estadístico de Cuba 2025 (Capítulo 13: Transporte y Seguridad Vial) de la ONEI. 
+Para dimensionar el impacto de los vehículos ligeros (motos y bicicletas) en el entorno urbano, se consultó el Anuario Estadístico de Cuba 2025 (Capítulo 13: Transporte y Seguridad Vial) de la ONEI.
 
-Aunque el parque automotor de cuatro ruedas sigue siendo el principal involucrado en siniestros, los datos oficiales muestran la exposición de los conductores de ciclos (motos y bicicletas). En 2025, las **"violaciones de los conductores de ciclos"** provocaron **31 accidentes**, dejando **5 fallecidos** y **31 lesionados** en todo el país — una categoría causal estrecha (0,4% del total nacional de 7,552 accidentes). 
-A nivel macro, La Habana es la provincia con mayor siniestralidad del país (2,590 accidentes en 2025), lo que coincide con la alta densidad de vehículos ligeros y la congestión del tráfico. Este contexto refuerza el hallazgo de que el mercado informal opera en un entorno de alto riesgo, no solo legal, sino también físico para los conductores.
+La ONEI no publica un desglose de accidentes por tipo de vehículo: el capítulo 13 no dice cuántos accidentes involucraron motos eléctricas, de combustión, bicicletas o patinetes por separado. La única serie temporal del anuario que habla exclusivamente de estos vehículos es la de **"violaciones de los conductores de ciclos"** (Tabla 13.15 del Anuario 2025; Tabla 23.5 en los anuarios anteriores).
 
- 
+El año más letal no fue el de más accidentes: fue **2019**, con **8 fallecidos en 32 accidentes (25%)**, uno de cada cuatro. En 2015 hubo más muertos en número (10), pero en proporción fue 14,5%. En 2025 la letalidad quedó segunda, con 16,1% (5 de 31).
+
+![Accidentes por violaciones de conductores de ciclos, 2014–2025](../reports/plots/ciclos_onei_2014_2025.svg)
+
+*Figura: Accidentes, lesionados y fallecidos por violaciones de conductores de ciclos, 2014–2025. 2022 y 2023 sin dato publicado. Fuente: ONEI, Anuario Estadístico de Cuba, Capítulo 13 (Tabla 13.15 del Anuario 2025; Tabla 23.5 en los anuarios anteriores).*
+
 ## 4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)
 
 A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil.
