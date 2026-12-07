@@ -273,10 +273,6 @@ La ONEI no publica un desglose de accidentes por tipo de vehículo: el capítulo
 
 El año más letal no fue el de más accidentes: fue **2019**, con **8 fallecidos en 32 accidentes (25%)**, uno de cada cuatro. En 2015 hubo más muertos en número (10), pero en proporción fue 14,5%. En 2025 la letalidad quedó segunda, con 16,1% (5 de 31).
 
-![Accidentes por violaciones de conductores de ciclos, 2014–2025](../reports/plots/ciclos_onei_2014_2025.svg)
-
-*Figura: Accidentes, lesionados y fallecidos por violaciones de conductores de ciclos, 2014–2025. 2022 y 2023 sin dato publicado. Fuente: ONEI, Anuario Estadístico de Cuba, Capítulo 13 (Tabla 13.15 del Anuario 2025; Tabla 23.5 en los anuarios anteriores).*
-
 ## 4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)
 
 A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil.
