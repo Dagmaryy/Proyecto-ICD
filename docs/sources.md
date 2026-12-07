@@ -1,6 +1,6 @@
 # Fuentes del Proyecto ICD
 
-Fecha de acceso: 2026-10-20 / 2026-11-05
+Fecha de acceso: 2026-10-20 / 2026-11-05 / 2026-12-07
 
 ## A. Fuentes Institucionales, Normativas y de Prensa Oficial
 *Nota: Se incluyen leyes generales, extrayendo exclusivamente los artículos referentes a motos, bicis y patinetes. Se descartaron las fuentes exclusivas de otros vehículos (remolques, triciclos).*
@@ -39,6 +39,13 @@ Fecha de acceso: 2026-10-20 / 2026-11-05
 | 30 | Granma (Montaje Local) | https://www.granma.cu/cuba/2026-04-01/empresa-mecanica-asume-montaje-de-triciclos-electricos-en-holguin | 2026-11-04 | OK | Impulso al ensamblaje local. |
 | 31 | Cubadebate (Importaciones) | http://www.cubadebate.cu/noticias/2026/10/05/cuba-autoriza-importaciones-comerciales-por-via-no-comercial-para-personas-naturales/ | 2026-11-04 | OK | Autorización de importaciones comerciales. |
 | 32 | Cubadebate (Ampliación entidades) | http://www.cubadebate.cu/noticias/2025/08/29/ministerio-de-transporte-amplia-red-de-entidades-autorizadas-para-la-comercializacion-de-ciclomotores-y-motocicletas-en-divisas-convertibles/ | 2026-11-05 | OK | Confirma la ampliación a 17 entidades autorizadas. |
+| 58 | Ley 109/2010, Código de Seguridad Vial | https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es10.pdf | 2026-12-07 | OK | Licencia obligatoria (Art. 261), categorías A y A1 (Art. 264), placa trasera única (Arts. 197–198), inspección técnica obligatoria (Arts. 211–213), Registro de Vehículos (Arts. 215–216, 221). |
+| 59 | Resolución 172/2026 (MFP) | https://www.gacetaoficial.gob.cu/es/resolucion-172-de-2026-de-ministerio-de-finanzas-y-precios | 2026-12-07 | OK | Impuesto Especial a Productos y Servicios sobre la venta: combustión 20%, eléctrica 5%, híbrida 15%; no es un arancel. |
+| 60 | Resolución 171/2026 (MFP) | https://www.gacetaoficial.gob.cu/es/resolucion-171-de-2026-de-ministerio-de-finanzas-y-precios | 2026-12-07 | OK | Valores referenciales mínimos para impuestos por venta/donación de usados: ciclomotores 132,500 CUP hasta cinco años; motocicletas/triciclos 265,000 CUP. |
+| 61 | Resolución 197/2026 (MFP) | https://www.gacetaoficial.gob.cu/es/resolucion-197-de-2026-de-ministerio-de-finanzas-y-precios | 2026-12-07 | OK | Tarifa progresiva para el viajero que formaliza una importación comercial: hasta 2,000 USD 15%; exceso 2,000–4,000 20%; 4,000–6,000 25%; más de 6,000 30%. |
+| 62 | Decreto-Ley 132/2026 | https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o83.pdf | 2026-12-07 | OK | Modifica el DL 22/2020 y autoriza a personas naturales a formalizar importaciones comerciales por la vía no comercial por encima de los límites. |
+| 63 | Resolución 173/2026 (MFP) | https://www.gacetaoficial.gob.cu/es/resolucion-173-de-2026-de-ministerio-de-finanzas-y-precios | 2026-12-07 | OK | Procedimiento para formar precios en CUP de vehículos de uso y de sus partes, piezas y accesorios de uso o recuperados. |
+| 64 | Resolución 52/2026 (MITRANS) | https://www.gacetaoficial.gob.cu/es/resolucion-52-de-2026-de-ministerio-del-transporte | 2026-12-07 | OK | Reglas complementarias de comercialización, importación, fabricación o ensamblaje y desarme; vendedores autorizados deben dar posventa, piezas, personal calificado, asistencia vial 24 h y estaciones de carga para eléctricos. |
 
 ## B. Fuentes del Canal Formal (Tiendas y Marketplaces)
 
