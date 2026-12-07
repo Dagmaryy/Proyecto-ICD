@@ -8,7 +8,7 @@ Se empleó una metodología mixta con tres fuentes de datos:
 
 - **Oferta (Cuantitativa):** 1,200 anuncios de Revolico (300 por categoría: motos eléctricas, motos de combustión, bicicletas y patinetes).
 - **Demanda (Cualitativa):** 30 entrevistas semiestructuradas a usuarios en La Habana, anonimizadas (E01–E30).
-- **Normativa (Documental):** Revisión de 57 fuentes oficiales (Gacetas Oficiales, Aduana, ONEI, VEDCA, prensa oficial).
+- **Normativa (Documental):** Revisión de 64 fuentes oficiales (Gacetas Oficiales, Aduana, ONEI, VEDCA, prensa oficial).
 
 ## 2. Pipeline de Datos en Python
 

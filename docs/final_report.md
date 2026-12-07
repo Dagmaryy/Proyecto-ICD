@@ -13,7 +13,7 @@
 
 ## Resumen Ejecutivo
 Este estudio presenta un análisis integral del mercado de vehículos ligeros (motos eléctricas, de combustión, bicicletas y patinetes) en La Habana, abordando tanto la oferta del mercado informal como la percepción de los usuarios y el marco regulatorio vigente. Para ello, se empleó una metodología mixta que combinó el análisis masivo de anuncios clasificados, entrevistas en profundidad a usuarios y la revisión de fuentes normativas oficiales.
-La evidencia empírica se apoya en 1,200 anuncios clasificados, 30 entrevistas en profundidad y 49 fuentes documentales.
+La evidencia empírica se apoya en 1,200 anuncios clasificados, 30 entrevistas en profundidad y 64 fuentes documentales.
 
 Los hallazgos principales revelan un mercado fuertemente centralizado en los municipios de mayor densidad comercial de la capital, donde la oferta informal domina en volumen. Contra la creencia popular, el estudio sugiere que el mercado informal no ofrece precios más competitivos que el canal formal. Por el contrario, los compradores asumen un sobreprecio significativo, impulsados por la necesidad de inmediatez, la escasez de inventario en las tiendas estatales, la opacidad documental (el 62,7% de los anuncios no menciona papeles) y la brecha de garantías (15 días frente a 180 días en el canal formal). 
 
@@ -360,7 +360,7 @@ Este estudio presenta las siguientes limitaciones metodológicas:
 
 1.  **Incidente de disco y recuperación forense:** Un fallo crítico en la partición del sistema operativo (Linux) durante el desarrollo obligó a detener el proyecto. Utilizando la herramienta forense TestDisk, se logró rescatar exitosamente el 100% de los 1,200 JSONs procesados, las transcripciones y los scripts. La caché HTML cruda fue recuperada desde un respaldo externo y reinsertada en el proyecto, garantizando la reproducibilidad. La única pérdida material fue la base de datos de la herramienta OpenCode, aunque el trabajo quedó documentado en registros forenses.
 2. **Informalidad del mercado:** El alto porcentaje de nulos en los campos de "estado" (72,4%) y "papeles" (62.7%) impidió generar un análisis concluyente sobre la legalidad y condición de los vehículos.
-3.  **Filtrado de fuentes normativas:** Las 49 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos.
+3.  **Filtrado de fuentes normativas:** Las 64 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos.
 4.  **Cobertura del canal informal:** La muestra se limita a los anuncios publicados en la plataforma Revolico. El mercado informal también opera a través de canales cerrados (Telegram, WhatsApp) que no fueron capturados.
 5.  **Sesgo temporal:** Los precios reflejan una "instantánea" del mercado en septiembre-octubre de 2026, no una evolución histórica a largo plazo.
 6.  **Precios pedidos vs. transacciones:** El estudio analiza los precios publicados (pedidos), no los precios de cierre finales de las negociaciones, los cuales suelen ser menores.
@@ -371,7 +371,7 @@ Este estudio presenta las siguientes limitaciones metodológicas:
 
 ## 6. Referencias y Fuentes Documentales
 
-El listado completo, detallado y categorizado de las **49 fuentes oficiales**, normativas, institucionales y de prensa utilizadas en este estudio se encuentra documentado en el archivo `docs/sources.md` dentro del repositorio del proyecto.
+El listado completo, detallado y categorizado de las **64 fuentes oficiales**, normativas, institucionales y de prensa utilizadas en este estudio se encuentra documentado en el archivo `docs/sources.md` dentro del repositorio del proyecto.
 
 Dichas fuentes incluyen:
 *   **Normativa legal:** Gacetas Oficiales de la República (Decretos 163/2026, 119/2024, Resoluciones 104, 174, 175, 340, entre otras).

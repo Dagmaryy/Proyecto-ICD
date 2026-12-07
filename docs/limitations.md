@@ -12,7 +12,7 @@ El alto porcentaje de nulos en los campos de "estado" (72.4%) y "papeles" (62.7%
 
 ## 3. Filtrado de fuentes normativas
 
-Las 57 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos (triciclos, remolques, vehículos de cuatro ruedas).
+Las 64 fuentes documentales fueron filtradas, extrayendo exclusivamente los artículos referentes a motos, bicicletas y patinetes, descartando normativas de otros vehículos (triciclos, remolques, vehículos de cuatro ruedas).
 
 ## 4. Cobertura del canal informal
 
