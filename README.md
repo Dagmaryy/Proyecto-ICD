@@ -91,7 +91,7 @@ Estado del proyecto (noviembre 2026)
 
 · Informe final: docs/final_report.md (7 secciones, cerrado)
 · Datos: 1,200 anuncios de Revolico + 30 entrevistas
-· Fuentes: 49 documentos normativos y de prensa
+· Fuentes: 64 documentos normativos y de prensa
 · Gráficos: 10 generados en reports/plots/, 6 integrados en el sitio web
 · Sitio web: index.html
 · Evidencia OpenCode: opencode/opencode_history.md + 11 prompts recuperados
