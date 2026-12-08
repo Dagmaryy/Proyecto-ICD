@@ -69,7 +69,7 @@ Técnicas de recolección
 
 1. Scraping web (Revolico).
 2. Entrevistas semiestructuradas.
-3. Análisis documental (49 fuentes: Gacetas Oficiales, ONEI, Cubadebate, Granma, VEDCA, etc.).
+3. Análisis documental (64 fuentes: Gacetas Oficiales, ONEI, Cubadebate, Granma, VEDCA, etc.).
 
 Técnicas de análisis
 
@@ -109,7 +109,7 @@ Documentación
 · docs/methodology.md — Pipeline técnico y fases.
 · docs/limitations.md — 10 limitaciones del estudio.
 · docs/decisions.md — 10 decisiones técnicas (ADR).
-· docs/sources.md — 49 fuentes normativas y de prensa.
+· docs/sources.md — 64 fuentes normativas y de prensa.
 · docs/journal.md — Bitácora cronológica del desarrollo.
 · opencode/opencode_history.md — Evidencia de uso de OpenCode.
 
