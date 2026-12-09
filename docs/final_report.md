@@ -135,7 +135,7 @@ Por su parte, el mercado de motos de combustión (N=272) presenta un comportamie
 Las características medianas generales son:
 *   **Año de Fabricación Mediano:** 2026 (n=41; lo que indica una gran presencia de vehículos nuevos o muy recientes).
 *   **Kilometraje Mediano:** 3,000 km (n=21; solo 21 de 300 anuncios declaran kilometraje, y uno de ellos, un Mishozuki 150 cc, declara 240,280 km, probablemente un error de captura).
-*   **Marcas dominantes:** Suzuki (30 anuncios), Lifan (22), Katzu (14) y Halcón (19), Ava (9) y MT (9). 97 anuncios de combustión no declaran marca y no entran en este conteo.
+*   **Marcas dominantes:** Suzuki (30 anuncios), Lifan (22), Halcón (19), Katzu (14), Ava (9) y MT (9). 97 anuncios de combustión no declaran marca y no entran en este conteo.
 
 **Conclusión del análisis técnico:** Mientras que el mercado eléctrico compite por ofrecer más autonomía y vatios al menor precio posible, el mercado de combustión se mantiene dominado por marcas históricas (Suzuki, Lifan) que ofrecen motos de 125cc a 150cc, con año de fabricación reciente y kilometrajes muy bajos (3,000 km, n=21). Esto sugiere que el comprador de combustión busca durabilidad mecánica, repuestos fáciles de encontrar y un precio de entrada asequible (alrededor de $1,950 USD), en lugar de eficiencia energética o altas prestaciones.
 
@@ -227,7 +227,7 @@ A continuación, se presenta una tabla comparativa que contrasta los datos verif
 | Característica | Canal Formal (VEDCA) | Canal Informal (Revolico) |
 | :--- | :--- | :--- |
 | **Precio del mismo modelo (4202/N3)** | **$1,300 USD** en tienda | **$1,800 USD** (mediana, n=10 en Revolico) |
-| **Precios de gama alta** | $2,115 USD (Modelo 4206) | Máximo VEDCA real: $2,600 USD (el máximo del dataset, $4,200, corresponde a otras marcas) |
+| **Precios de gama alta** | $2,115 USD (Modelo 4206) | Máximo VEDCA real: $2,600 USD (el máximo de los 1,200 anuncios, $4,200, corresponde a otras marcas) |
 | **Disponibilidad** | Limitada por stock estatal (modalidad "llave en mano") | Inmediata (el anuncio está activo) |
 | **Legalidad (Papeles)** | 100% legalizado y facturado | **62.7% no menciona** si tiene papeles |
 
@@ -250,7 +250,7 @@ Este diferencial de precio entre canales no se explica por el margen comercial l
 
 El análisis de las fichas técnicas oficiales revela que el canal formal ofrece garantías estructuradas. En el caso de **VEDCA (modelo 4202)**, la cobertura oficial es de **180 días** para batería y motor, **90 días** para frenos, componentes eléctricos y cargador, y **7 días** para ajustes generales.
 
-En el mercado informal (Revolico), la situación es más heterogénea de lo que sugiere la percepción común. El **39.5% de los anuncios (474 de 1,200) menciona explícitamente una garantía**, pero la mediana de esa garantía es de apenas **15 días** —un periodo insignificante frente a los 180 días del canal formal. El 60.5% restante no ofrece ningún tipo de respaldo. La única protección real que tiene el comprador informal es la prueba de funcionamiento al momento de la compra. Esta diferencia (15 días vs. 180 días, o ausencia total de garantía en la mayoría de los casos) es el principal argumento de valor del canal formal frente al informal.
+En el mercado informal (Revolico), la situación es más heterogénea de lo que sugiere la percepción común. El **39.5% de los anuncios (474 de 1,200) menciona explícitamente una garantía**, pero la mediana de esa garantía es de apenas **15 días** —un periodo insignificante frente a los 180 días del canal formal. El 60.5% restante no menciona ninguna garantía. La única protección real que tiene el comprador informal es la prueba de funcionamiento al momento de la compra. Esta diferencia (15 días vs. 180 días, o ausencia total de garantía en la mayoría de los casos) es el principal argumento de valor del canal formal frente al informal.
 
 **Sobre el stock y los tiempos de entrega (P26):**
 Según la información oficial de VEDCA, el proceso de compra opera bajo la modalidad de "llave en mano": el cliente compra en la tienda (42 y 23, Playa), realiza el pago bancario, y la orden se procesa en aproximadamente **24 horas** para que el cliente retire el vehículo en la propia fábrica. Aunque las fuentes oficiales no documentan la existencia de "listas de espera" o colas públicas, la limitada capacidad de importación del país y la alta demanda (evidenciada en las entrevistas) sugieren que el acceso a estos vehículos formales puede estar sujeto a la disponibilidad de inventario en el momento de la compra.
@@ -300,7 +300,7 @@ A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos
 
 ### 4.1. Perfil demográfico y ubicación (P11)
 El usuario típico de este mercado es una persona joven, con una **edad promedio de 27 años (mediana 20; n=29)**, aunque el rango etario es bastante amplio, abarcando desde estudiantes de 16 años hasta profesionales de 63 años. 
-En cuanto a la distribución geográfica, la muestra se concentró principalmente en **Habana del Este (8 entrevistados)**, seguido de **Arroyo Naranjo (4) y Playa (4)**. Les siguen Diez de Octubre, Marianao y Guanabacoa, con 3 entrevistados cada uno. Predominan los estudiantes universitarios y los trabajadores por cuenta propia (barberos, cocineros, entre otros oficios), así como profesores universitarios.
+En cuanto a la distribución geográfica, la muestra se concentró principalmente en **Habana del Este (8 entrevistados)**, seguido de **Arroyo Naranjo (4) y Playa (4)**. Les siguen Diez de Octubre, Marianao y Guanabacoa, con 3 entrevistados cada uno. Los 5 restantes son de San Miguel del Padrón (2), Plaza (2) y Boyeros (1). Predominan los estudiantes universitarios y los trabajadores por cuenta propia (barberos, cocineros, entre otros oficios), así como profesores universitarios.
 
 > *"Vendo materiales y eso de la construcción. Estudio también."* (E20)
 
@@ -395,7 +395,7 @@ Este estudio presenta las siguientes limitaciones metodológicas:
 El listado completo, detallado y categorizado de las **64 fuentes oficiales**, normativas, institucionales y de prensa utilizadas en este estudio se encuentra documentado en el archivo `docs/sources.md` dentro del repositorio del proyecto.
 
 Dichas fuentes incluyen:
-*   **Normativa legal:** Gacetas Oficiales de la República (Decretos 163/2026, 119/2024, Resoluciones 104, 174, 175, 340, entre otras).
+*   **Normativa legal:** Gacetas Oficiales de la República (Ley 109/2010; Decretos 163/2026 y 119/2024; Decreto-Ley 132/2026; Resoluciones 104, 171, 172, 173, 174, 175, 197 y 340; Resolución 52/2026, entre otras).
 *   **Datos macroestadísticos:** Anuario Estadístico de Cuba 2025 (ONEI) - Capítulo 13: Transporte y Seguridad Vial.
 *   **Catálogos del Canal Formal:** Fichas técnicas y precios de VEDCA (única entidad formal con catálogo web completo verificable).
 *   **Plataformas de clasificados (canal informal):** Revolico (origen de los 1,200 anuncios) e iTENCEL (marketplace informal alternativo a Revolico).
