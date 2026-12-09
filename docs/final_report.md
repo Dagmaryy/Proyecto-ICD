@@ -200,6 +200,15 @@ La Resolución 340 establece los valores de referencia en aduana (base imponible
 *   Patineta eléctrica: **$60.00 USD**.
 *   Batería de litio: **$60.00 USD**.
 
+**Otras normas del paquete normativo de 2026:**
+El marco legal no se agota en el Decreto 163 y la Resolución 340. El paquete normativo de 2026 lo completan otras seis normas:
+*   **Resolución 172/2026 (MFP) — Impuesto Especial:** grava la **venta** de vehículos, no su importación. Las tasas son **20% para combustión, 5% para eléctricos y 15% para híbridos** (10% y 3% respectivamente para los ensamblados en Cuba por personas jurídicas autorizadas). **No aplica a la importación personal para uso propio.**
+*   **Resolución 171/2026 (MFP) — Valores mínimos de usados:** fija los valores referenciales mínimos para calcular los impuestos por venta o donación de vehículos usados: **ciclomotores 132.500 CUP** hasta 5 años (66.250 de 5 a 15 años; 33.125 con más de 15) y **motocicletas y triciclos 265.000 CUP** (132.500; 66.250).
+*   **Resolución 197/2026 (MFP) — Tarifa progresiva del viajero:** para el viajero que formaliza una importación comercial: hasta 2.000 USD, **15%**; el exceso de 2.000 a 4.000 USD, **20%**; de 4.000 a 6.000 USD, **25%**; y más de 6.000 USD, **30%**.
+*   **Decreto-Ley 132/2026:** modifica el Decreto-Ley 22/2020 y autoriza a las personas naturales a formalizar importaciones comerciales por la vía no comercial, por encima de los límites establecidos.
+*   **Resolución 173/2026 (MFP):** establece el procedimiento para formar los **precios en CUP** de los vehículos de uso y de sus partes, piezas y accesorios de uso o recuperados.
+*   **Resolución 52/2026 (MITRANS):** reglas complementarias de comercialización, importación, fabricación o ensamblaje y desarme. Los vendedores autorizados deben garantizar **posventa, piezas, personal calificado, asistencia vial 24 horas y estaciones de carga** para los vehículos eléctricos.
+
 ### 3.2. Entidades autorizadas y opacidad de precios (Preguntas 23 y 24)
 
 La Resolución 17/2026 del MINCIN (Gaceta Oficial No. 65) aprueba la comercialización de vehículos por **21 entidades** (conteo según la resolución; pendiente de verificación contra el texto oficial de la Gaceta 65, pues las fuentes secundarias consultadas citan 17): 17 en su apartado primero (IMPEXPORT, MCV Comercial, MULTISERVI, CIMEX, DUNA, SASA, UNEVOL, Tiendas Caribe, TRANSIMPORT, TRADEX, PALCO, MAQUIMPORT, LOGINTER, CONSTRUIMPORT, EISA, AXESS y Agencia Importadora Caribe) y 4 adicionales en apartados específicos: SOLIMPORT (ciclomotores y motocicletas), DIVSE e IMPLUS (del Grupo PALCO, para ciclomotores, motocicletas, triciclos y cuatriciclos) y DIVEP (vehículos de motor, remolques y semirremolques).
@@ -272,6 +281,18 @@ Para dimensionar el impacto de los vehículos ligeros (motos y bicicletas) en el
 La ONEI no publica un desglose de accidentes por tipo de vehículo: el capítulo 13 no dice cuántos accidentes involucraron motos eléctricas, de combustión, bicicletas o patinetes por separado. La única serie temporal del anuario que habla exclusivamente de estos vehículos es la de **"violaciones de los conductores de ciclos"** (Tabla 13.15 del Anuario 2025; Tabla 23.5 en los anuarios anteriores).
 
 El año más letal no fue el de más accidentes: fue **2019**, con **8 fallecidos en 32 accidentes (25%)**, uno de cada cuatro. En 2015 hubo más muertos en número (10), pero en proporción fue 14,5%. En 2025 la letalidad quedó segunda, con 16,1% (5 de 31).
+
+### 3.6. Licencias de conducción, registro y circulación (Ley 109/2010)
+
+La **Ley 109/2010, Código de Seguridad Vial**, fija lo que necesita un conductor para circular legalmente:
+
+*   **Licencia obligatoria (Art. 261):** nadie puede conducir sin licencia de conducción.
+*   **Categorías (Art. 264):** la **A** es para motocicletas y la **A1** para ciclomotores.
+*   **Una sola chapa trasera (Arts. 197–198):** las motocicletas llevan una única placa, la expedida por el Registro de Vehículos.
+*   **Inspección técnica obligatoria (Arts. 211–213):** el vehículo debe tener su certificado de inspección técnica actualizado.
+*   **Registro de Vehículos (Arts. 215–216 y 221):** la inscripción en el registro autoriza la licencia de circulación y las chapas. Los cambios —transferencias, cambio de motor o de combustible, de carrocería o chasis, o pérdida— deben comunicarse al Registro en **30 días**.
+
+En las entrevistas del estudio, **16 de los 30 entrevistados (53%) circulaban sin licencia**, y entre el 60% y el 67% operaba sin licencia de conducción de moto. La norma existe, pero en la práctica más de la mitad del mercado informal circula al margen de ella.
 
 ## 4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)
 
