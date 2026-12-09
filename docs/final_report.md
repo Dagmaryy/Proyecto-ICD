@@ -72,7 +72,7 @@ Se observa que, aunque Topmaq lidera en volumen de oferta, Yoazaki ostenta el pr
 
 El análisis geográfico de los 1,200 anuncios revela una fuerte centralización de la oferta en determinados municipios de La Habana. **Centro Habana** lidera con **303 anuncios**, seguido de **Playa** con **217**. Les siguen Diez de Octubre (131), Plaza (128) y Cerro (75). Los municipios periféricos como Regla, Guanabacoa o Cotorro presentan una oferta marginal (20 anuncios o menos cada uno).
 
-Sin embargo, **la cantidad de anuncios no se correlaciona directamente con el precio**. Al cruzar la oferta con el precio mediano por municipio, emergen hallazgos interesantes:
+Sin embargo, **la cantidad de anuncios no se correlaciona directamente con el precio** (Pearson r=0,183; Spearman ρ=0,114; 15 municipios). Al cruzar la oferta con el precio mediano por municipio, emergen hallazgos interesantes:
 
 | Municipio | Mediana (USD) |
 | :--- | :---: |
@@ -96,7 +96,7 @@ Sin embargo, **la cantidad de anuncios no se correlaciona directamente con el pr
 *   Por el contrario, **La Habana Vieja** registra el precio mediano más bajo (**$670 USD**), seguido de **Habana del Este** ($750 USD) y **Arroyo Naranjo** ($800 USD).
 
 **Análisis:**
-Esta distribución sugiere un mercado segmentado geográficamente. Los municipios del centro-oeste (Centro Habana y Playa) concentran el mayor volumen de oferta, probablemente por su alta densidad poblacional y flujo comercial. Sin embargo, los precios más altos se encuentran en municipios como Cerro o Cotorro, lo que podría estar asociado a la venta de vehículos de mayor gama o con mejores condiciones técnicas. 
+Esta distribución sugiere un mercado segmentado geográficamente. Los municipios del centro-oeste (Centro Habana y Playa) concentran el mayor volumen de oferta, probablemente por su alta densidad poblacional y flujo comercial. Sin embargo, los precios más altos se encuentran en municipios como Cerro o Cotorro, lo que podría estar asociado a la venta de vehículos de mayor gama o con mejores condiciones técnicas. Las diferencias entre municipios reflejan sobre todo qué tipo de vehículo se vende en cada uno: Cerro da $1.700 porque el 40% de sus 75 anuncios son eléctricas, mientras que Habana Vieja da $670 porque solo 8 de sus 58 anuncios son eléctricas (28 patinetes y 16 bicis). 
 
 En contraste, los municipios periféricos del este (Habana del Este) y La Habana Vieja presentan tanto una baja oferta como precios más asequibles, lo que refleja una dinámica de mercado más orientada a la micromovilidad o a vehículos de entrada.
 
@@ -120,7 +120,7 @@ Para evaluar la relación calidad-precio de las tres categorías eléctricas, se
 *   Los **patinetes**, a pesar de tener un precio mediano similar al de las bicicletas, presentan el costo por vatio más alto ($1.19). Esto indica que, por cada unidad de potencia, el comprador paga más en comparación con las otras categorías.
 
 **El impacto de la tecnología de baterías:**
-El análisis de las tres categorías eléctricas (motos, bicis y patinetes) revela que predomina el uso de **batería de litio**: 323 anuncios declaran esta tecnología, frente a 109 que declaran gel/plomo. Aunque tradicionalmente el litio era un componente premium, los datos muestran que el precio mediano de los vehículos que montan litio ($800 USD) es casi idéntico al de los que montan gel/plomo ($780 USD). Es decir, el litio se ha convertido en el estándar del mercado informal sin que ello implique un sobreprecio significativo para el comprador. En cuanto a la carga, el tiempo solo se declara en 42 anuncios (mediana 6 h); de ellos, 11 son de litio (mediana 6 h) y ninguno de gel/plomo, por lo que no hay base para comparar ambas tecnologías.
+El análisis de las tres categorías eléctricas (motos, bicis y patinetes) revela que predomina el uso de **batería de litio**: 323 anuncios declaran esta tecnología, frente a 109 que declaran gel/plomo. Otros 13 anuncios declaran LiFePO4. Aunque tradicionalmente el litio era un componente premium, los datos muestran que el precio mediano global de los vehículos que montan litio ($800 USD) es casi idéntico al de los que montan gel/plomo ($780 USD). Pero esa igualdad esconde dos efectos opuestos: en las motos eléctricas el litio ($2.550, n=118) cuesta casi el triple que el gel ($860, n=26), mientras que en los patinetes ocurre al revés (litio $500, n=100, frente a gel $770, n=80). En cuanto a la carga, el tiempo solo se declara en 42 anuncios (mediana 6 h); de ellos, 11 son de litio (mediana 6 h) y ninguno de gel/plomo, por lo que no hay base para comparar ambas tecnologías.
 
 **Análisis de Motos de Combustión:**
 Por su parte, el mercado de motos de combustión (N=272) presenta un comportamiento dominado por la practicidad. La distribución de cilindradas revela que el mercado se concentra abrumadoramente en motores pequeños y medianos:
@@ -141,7 +141,7 @@ Las características medianas generales son:
 
 
 ### 2.5. Formalidad y Logística (Preguntas 7, 8 y 9)
-Un hallazgo crítico es la falta de información legal. Considerando los 1,200 anuncios en su conjunto, el 72,4% no especifica si el vehículo es nuevo o usado (869 de 1,200), y el 62.7% no menciona si cuenta con papeles en regla. Al desagregar por categoría, se observa una opacidad transversal y creciente a medida que disminuye el precio del vehículo: el 40.0% de las motos eléctricas no menciona papeles, seguido por el 56.3% de los patinetes, el 69.7% de las motos de combustión y un alarmante 84.7% en el caso de las bicicletas. Esto evidencia que la informalidad y el riesgo legal son mayores en los vehículos de menor costo.
+Un hallazgo crítico es la falta de información legal. Considerando los 1,200 anuncios en su conjunto, el 72,4% no especifica si el vehículo es nuevo o usado (869 de 1,200), y el 62.7% no menciona si cuenta con papeles en regla. Al desagregar por categoría, se observa una opacidad transversal: el 40.0% de las motos eléctricas no menciona papeles, seguido por el 56.3% de los patinetes, el 69.7% de las motos de combustión y un alarmante 84.7% en el caso de las bicicletas. La opacidad creciente al bajar el precio solo se cumple en bicis; en combustión el gradiente es inverso: los anuncios de $1.000–2.000 mencionan papeles en el 43,1% de los casos (50/116), frente a solo el 23,2% (41/177) en los de $2.000 o más. Esto evidencia que la informalidad y el riesgo legal son mayores en los vehículos de menor costo.
 
 **Estructura de la oferta y concentración de vendedores:**
 El mercado informal está altamente atomizado. Existen **580 vendedores únicos** para los 1,195 anuncios con vendedor identificable. Los 5 anuncios restantes se publicaron en Revolico sin nombre de vendedor (la plataforma permite el anonimato), por lo que no aportan al conteo de concentración. Sin embargo, el análisis de concentración revela una estructura de "élite de intermediarios": el **58,8% de los vendedores (341 personas) concentra el 80% de los anuncios**, mientras que el 41,2% restante son vendedores casuales que publican muy poco. 
