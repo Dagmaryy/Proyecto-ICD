@@ -292,7 +292,7 @@ La **Ley 109/2010, Código de Seguridad Vial**, fija lo que necesita un conducto
 *   **Inspección técnica obligatoria (Arts. 211–213):** el vehículo debe tener su certificado de inspección técnica actualizado.
 *   **Registro de Vehículos (Arts. 215–216 y 221):** la inscripción en el registro autoriza la licencia de circulación y las chapas. Los cambios —transferencias, cambio de motor o de combustible, de carrocería o chasis, o pérdida— deben comunicarse al Registro en **30 días**.
 
-En las entrevistas del estudio, **16 de los 30 entrevistados (53%) circulaban sin licencia**, y entre el 60% y el 67% operaba sin licencia de conducción de moto. La norma existe, pero en la práctica más de la mitad del mercado informal circula al margen de ella.
+En las entrevistas del estudio, **21 de los 30 entrevistados (70%) circulaban sin licencia de conducción de moto**. La norma existe, pero en la práctica más de la mitad del mercado informal circula al margen de ella.
 
 ## 4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)
 
@@ -353,7 +353,7 @@ Respecto a los fallos técnicos, **11 de los 26 entrevistados que respondieron (
 > *"El problema más grave fue cuando se me dañó la batería. Después de unos tres años y pico de uso. Y estuvo como un año detenida la moto guardada en mi casa hasta que le pude comprar otra batería. Porque la batería cuesta bastante caro."* (E18)
 
 ### 4.5. Legalidad y Seguridad
-Existe una alta prevalencia de operación al margen de la normativa. **16 de los 30 (53%) entrevistados afirman no tener licencia de conducción**; sumando quienes tienen solo permiso, licencia en trámite o circulan en bicimoto sin licencia, entre 18 y 20 de 30 (60–67%) operan sin licencia de conducción de moto. Solo 8 de 30 (27%) tienen licencia. Muchos justifican esto comprando modelos clasificados como "bicimotos" (con pedales, aunque los quiten después) para evadir la necesidad legal de licencia. 
+Existe una alta prevalencia de operación al margen de la normativa. **21 de los 30 entrevistados (70%) afirman no tener licencia de conducción**; solo **9 de 30 (30%)** tienen licencia. Muchos justifican esto comprando modelos clasificados como "bicimotos" (con pedales, aunque los quiten después) para evadir la necesidad legal de licencia. 
 
 > *"Porque tiene pedales y eso. Los pedales se los quité. No me gustan. Son incómodos para mí. Entonces se los quité. Los tengo guardados por si algún día la vendo. Se los puedo poner porque vinieron con ellos."* (E23)
 
@@ -386,7 +386,7 @@ Este estudio presenta las siguientes limitaciones metodológicas:
 5.  **Sesgo temporal:** Los precios reflejan una "instantánea" del mercado en septiembre-octubre de 2026, no una evolución histórica a largo plazo.
 6.  **Precios pedidos vs. transacciones:** El estudio analiza los precios publicados (pedidos), no los precios de cierre finales de las negociaciones, los cuales suelen ser menores.
 7.  **Validación de Clústeres:** Aunque se aplicaron pruebas estadísticas (Silhouette y ANOVA) que validaron la separación de los grupos, el clustering se realizó sobre una muestra de 231 motos (las que tenían datos completos), lo que representa el 77% de la categoría.
-8. **Muestra de entrevistas no probabilística:** Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 60–67% sin licencia —53% explícito—) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales.
+8. **Muestra de entrevistas no probabilística:** Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 70% sin licencia) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales.
 9. **Subrepresentación del universo importado:** Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Cubadebate (a partir de Granma) reporta 19,443 ciclomotores y motocicletas eléctricas importados directamente por personas naturales como equipaje no acompañado o envío, al cierre de junio de 2026 (fuente #10 en `docs/sources.md`), lo que da una idea de la escala del mercado que subyace a los anuncios analizados.
 10. **Canal formal sin entrevistas primarias:** Aunque el diseño original contemplaba entrevistas a stakeholders (tiendas, importadoras, talleres), el acceso a estos actores no fue posible en el marco del estudio. La caracterización del canal formal se construyó exclusivamente a partir de fuentes documentales y sitios web oficiales, lo que limita la triangulación de la información de precios y procesos internos.
 
