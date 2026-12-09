@@ -296,7 +296,7 @@ En las entrevistas del estudio, **21 de los 30 entrevistados (70%) circulaban si
 
 ## 4. Perfil del Usuario y Entrevistas (Preguntas 11 a 17 y 20)
 
-A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil.
+A partir del análisis de las 30 entrevistas realizadas a usuarios de vehículos ligeros en La Habana, se construyó el siguiente perfil. Cinco de las 30 entrevistas (E2, E8, E17, E20 y E21) versan sobre motos de combustión, no eléctricas, y sus precios alimentan los agregados de esta sección: la media de precio pagado es $1.369,6 con las 30 y $1.293,7 solo eléctricas (n=25); la mediana ($1.400) no cambia.
 
 ### 4.1. Perfil demográfico y ubicación (P11)
 El usuario típico de este mercado es una persona joven, con una **edad promedio de 27 años (mediana 20; n=29)**, aunque el rango etario es bastante amplio, abarcando desde estudiantes de 16 años hasta profesionales de 63 años. 
@@ -312,7 +312,7 @@ El uso del vehículo es fundamentalmente un **transporte personal (26 de 30 entr
 > *"Puede ser para moverte y resolver tu problema, o es como un hobby. Me gusta hacer carreras de motos y eso."* (E20)
 
 ### 4.3. Compra y Precio (P13, P14 y P15)
-El precio mediano pagado por los entrevistados fue de $1,400 USD, con un promedio de $1,370 USD. Es importante destacar que casi la totalidad de las transacciones se realizaron en dólares estadounidenses (28 de 30), con casos aislados en CUP o EUR. Un entrevistado pagó 1,200 EUR, convertidos a USD al tipo aproximado de 1,16 para el cálculo de la media.
+El precio mediano pagado por los entrevistados fue de $1,400 USD, con un promedio de $1,370 USD. Es importante destacar que casi la totalidad de las transacciones se realizaron en dólares estadounidenses (28 de 30), con casos aislados en CUP o EUR. Un entrevistado pagó 1,200 EUR, convertidos a USD al tipo aproximado de 1,16 para el cálculo de la media. Cuatro de esos precios no son transacciones del propio entrevistado: E18 no compró su moto (la heredó de un primo que emigró; sus $2.000 son una estimación), E12 y E15 las pagaron sus padres, y E5 la compró su padre estando él en Argentina.
 
 La mayoría de las compras se realizaron a través de intermediarios, importadores particulares o conocidos, y muchos de los vehículos fueron traídos del extranjero (Centroamérica, Estados Unidos, China) por familiares o amigos. Los usuarios destacan que elegir la moto eléctrica les permitió acceder a un vehículo más económico que las motos de combustión, sin necesidad de lidiar con los altos precios de la gasolina.
 
@@ -327,6 +327,8 @@ Al indagar por qué eligieron ese canal específico de compra, **el precio más 
 Al preguntar qué factor pesó más en la decisión de compra, el **precio aparece como el factor dominante**: 18 de 28 entrevistados que respondieron (64.3%) lo mencionaron, solo o combinado con otro. La autonomía le sigue con 12 menciones (42.9%), y en tercer lugar aparecen el motor/potencia (3) y la marca/confiabilidad (2). Seis entrevistados mencionaron explícitamente la combinación precio-autonomía como el binomio decisivo. Este resultado cuantifica lo que las entrevistas ya sugerían cualitativamente: la compra de un vehículo ligero en La Habana es, ante todo, una decisión económica. Pero el "precio" que pesa en la decisión no es solo el de adquisición: es también el costo de operación de la alternativa. La gasolina, en el contexto cubano, hace inviable económicamente la moto de combustión para amplios sectores:
 
 > *"Un litro de combustible cuesta 2.5 dólares. Si gastas 2 litros a la semana, son 5 dólares. En un mes son 25 dólares [sic] en transporte. Un gasto que supera el salario de un profesor."* (E13) 
+
+El precio del litro no es uno solo: E13 lo cifra en $2,5, mientras E5 habla de 1.900–2.000 pesos cubanos y E9 de 2.500 pesos cubanos por litro.
 
 > *"A través de la tarjeta clásica en los cupés que te facilita el Estado, solo hay que tener dinero en la tarjeta. Más difícil es tener dinero en la tarjeta."* (E17)
 
@@ -357,7 +359,7 @@ Existe una alta prevalencia de operación al margen de la normativa. **21 de los
 
 > *"Porque tiene pedales y eso. Los pedales se los quité. No me gustan. Son incómodos para mí. Entonces se los quité. Los tengo guardados por si algún día la vendo. Se los puedo poner porque vinieron con ellos."* (E23)
 
-Para proteger sus vehículos, los métodos más comunes son el uso de **candados, alarmas (algunas con GPS) y guardarlos dentro de sus casas o garajes**, dado el alto índice de robos que mencionan en las entrevistas.
+Para proteger sus vehículos, los métodos más comunes son el uso de **candados, alarmas (algunas con GPS) y guardarlos dentro de sus casas o garajes**. Solo 2 de los 30 entrevistados (E13 y E22) mencionan explícitamente un robo, aunque la precaución es generalizada.
 
 > *"Un candado, una alarma, GPS. La alarma ya se le rompió, tengo que repararla. Pero uso un candado. GPS no uso. Le pongo una capa para proteger la lluvia. La guardo dentro de mi casa."* (E18)
 
@@ -386,9 +388,10 @@ Este estudio presenta las siguientes limitaciones metodológicas:
 5.  **Sesgo temporal:** Los precios reflejan una "instantánea" del mercado en septiembre-octubre de 2026, no una evolución histórica a largo plazo.
 6.  **Precios pedidos vs. transacciones:** El estudio analiza los precios publicados (pedidos), no los precios de cierre finales de las negociaciones, los cuales suelen ser menores.
 7.  **Validación de Clústeres:** Aunque se aplicaron pruebas estadísticas (Silhouette y ANOVA) que validaron la separación de los grupos, el clustering se realizó sobre una muestra de 231 motos (las que tenían datos completos), lo que representa el 77% de la categoría.
-8. **Muestra de entrevistas no probabilística:** Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 70% sin licencia) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales.
+8. **Muestra de entrevistas no probabilística:** Las 30 entrevistas semiestructuradas se seleccionaron por conveniencia y bola de nieve, no mediante muestreo aleatorio. Los porcentajes reportados en la Sección 4 (por ejemplo, 80% de preferencia por la moto eléctrica, 50% con problemas de carga, 70% sin licencia) describen la composición de esta muestra específica y no deben interpretarse como prevalencias poblacionales. Con N=30, los intervalos de confianza son amplios y el margen de error estimado supera ±15 puntos porcentuales. Además, la muestra está reclutada en el entorno universitario inmediato: 6 estudiantes de Ciencia de la Computación, 3 profesores universitarios (2 de la Facultad de Matemática y Computación), y 1 estudiante de Matemática; 9–10 de los 30 pertenecen a ese entorno.
 9. **Subrepresentación del universo importado:** Si bien la muestra de 1,200 anuncios es robusta para caracterizar el canal Revolico, representa una fracción del total de vehículos que ingresan al país. Cubadebate (a partir de Granma) reporta 19,443 ciclomotores y motocicletas eléctricas importados directamente por personas naturales como equipaje no acompañado o envío, al cierre de junio de 2026 (fuente #10 en `docs/sources.md`), lo que da una idea de la escala del mercado que subyace a los anuncios analizados.
 10. **Canal formal sin entrevistas primarias:** Aunque el diseño original contemplaba entrevistas a stakeholders (tiendas, importadoras, talleres), el acceso a estos actores no fue posible en el marco del estudio. La caracterización del canal formal se construyó exclusivamente a partir de fuentes documentales y sitios web oficiales, lo que limita la triangulación de la información de precios y procesos internos.
+11. **Precio ambiguo de E14:** E14 declaró un precio ambiguo ("2.700 dólares, 1.700 dólares en total") y el análisis codifica $1.700 sin nota; si fueran $2.700, la media pasaría de $1.370 a $1.403 (la mediana no cambia).
 
 ## 6. Referencias y Fuentes Documentales
 

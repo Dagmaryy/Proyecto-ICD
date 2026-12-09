@@ -71,8 +71,10 @@ _tab("uso", "uso_comercial", "USO: comercial",
      guardar_como="uso_comercial")
 
 # ---------- 3. PRECIO PAGADO ----------
+TIPO_EUR_USD = 1.16  # conversión documentada en §4.3 del informe
 precios = [
     float(e["compra"]["precio_total"])
+    * (TIPO_EUR_USD if e.get("compra", {}).get("moneda") == "EUR" else 1)
     for e in entrevistas
     if _limpiar(e.get("compra", {}).get("precio_total"))
 ]
