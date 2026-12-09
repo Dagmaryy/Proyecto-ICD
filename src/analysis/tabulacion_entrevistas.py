@@ -115,16 +115,19 @@ def _agrupar_licencia(v):
         return "Con licencia"
     if v_low in ("false", "no"):
         return "Sin licencia"
-    if "bicimoto" in v_low:
-        return "Bicimoto (sin requisito)"
-    if "trámite" in v_low or "proceso" in v_low:
-        return "Licencia en trámite"
     if "permiso" in v_low:
         return "Con permiso, sin licencia"
+    # El orden importa: "no tiene licencia" va antes que "tiene licencia"
+    # porque lo contiene; y "tiene licencia" va antes que "bicimoto" para
+    # que el bicimoto que SÍ tiene licencia cuente como Con licencia.
     if "no tiene licencia" in v_low:
         return "Sin licencia"
     if "tiene licencia" in v_low:
         return "Con licencia"
+    if "bicimoto" in v_low:
+        return "Bicimoto (sin requisito)"
+    if "trámite" in v_low or "proceso" in v_low:
+        return "Licencia en trámite"
     return "Mixto / otro"
 
 _tab("legal_seguridad", "tiene_licencia_chapa",
