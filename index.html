@@ -620,13 +620,13 @@ actualizarUI();
   <script>
     (function() {
       Plotly.newPlot("chart-cilindradas", [{
-        x: ['125 cc', '150 cc', '200 cc', '250 cc', '175 cc', '180 cc', '50 cc'],
-        y: [109, 63, 60, 28, 7, 3, 2],
+        x: ['50 cc', '125 cc', '150 cc', '175 cc', '180 cc', '200 cc', '250 cc'],
+        y: [2, 109, 63, 7, 3, 60, 28],
         type: "bar",
-        marker: { color: ['#8ec3e9', '#69b2e1', '#186faf', '#1F4E79', '#5689c0', '#A9C7DE', '#E5E7EB'] },
-        text: ['109', '63', '60', '28', '7', '3', '2'],
+        marker: { color: ['#E5E7EB', '#8ec3e9', '#69b2e1', '#5689c0', '#A9C7DE', '#186faf', '#1F4E79'] },
+        text: ['2', '109', '63', '7', '3', '60', '28'],
         textposition: "outside",
-        customdata: [1950, 1979, 2500, 2600, 2500, 2800, 650],
+        customdata: [650, 1950, 1979, 2500, 2800, 2500, 2600],
         hovertemplate: '<b>Motor de %{x}</b><br>Anuncios: %{y}<br>Precio mediano: <b>$%{customdata:,.0f} USD</b><extra></extra>'
       }], {
         paper_bgcolor: "#FFFFFF", plot_bgcolor: "#FFFFFF",
@@ -764,7 +764,7 @@ actualizarUI();
         text: ['Gama Baja (175)', 'Gama Media (88)', 'Gama Alta (9)'],
         textposition: ['bottom center', 'bottom center', 'top center'],
         marker: {
-          size: [70, 50, 20],
+          size: [70, 35, 4],
           color: ['#8ec3e9', '#186faf', '#C89933'],
           line: { color: 'white', width: 2 },
           opacity: 0.9
