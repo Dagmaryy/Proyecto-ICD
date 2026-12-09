@@ -832,7 +832,7 @@ actualizarUI();
 <p><strong>Valores de referencia y Aranceles (P22):</strong> La Resolución 340 establece los valores de referencia en aduana (base imponible) para calcular los impuestos:</p>
 
 <figure class="chart">
-  <figcaption class="chart-caption">Aranceles de aduana: El costo de importar (USD)</figcaption>
+  <figcaption class="chart-caption">Valores de referencia en aduana (USD)</figcaption>
   <div id="chart-aranceles" style="height:400px; width:100%;"></div>
   <script>
     (function() {
@@ -845,7 +845,7 @@ actualizarUI();
         text: ['$850', '$200', '$100', '$60', '$60'],
         textposition: "outside",
         textfont: { size: 14, weight: "bold" },
-        hovertemplate: '<b>%{y}</b><br>Arancel: %{text} USD<extra></extra>'
+        hovertemplate: '<b>%{y}</b><br>Valor de referencia: %{text} USD<extra></extra>'
       }], {
         paper_bgcolor: "#FFFFFF", plot_bgcolor: "#FFFFFF",
         font: { family: "Inter, sans-serif", color: "#333333" },
@@ -857,7 +857,7 @@ actualizarUI();
   <p class="chart-source">Fuente: elaboración propia a partir de la normativa aduanera vigente (ver Sección 3).</p>
 </figure>
 
-<p>Como muestra el gráfico, el sistema de aduanas castiga fuertemente la importación de vehículos de combustión: una motocicleta de gasolina (sin sidecar) tributa <strong>$850 USD</strong>, más de cuatro veces el costo de una motocicleta eléctrica (<strong>$200 USD</strong>). Los vehículos de micromovilidad (bicicletas y patinetas) y las baterías de litio tienen valores de referencia marginales de entre <strong>$60 y $100 USD</strong>.</p>
+<p>Como muestra el gráfico, el sistema de aduanas castiga fuertemente la importación de vehículos de combustión: una motocicleta de gasolina (sin sidecar) tiene un valor de referencia en aduana de <strong>$850 USD</strong> (base imponible), más de cuatro veces el costo de una motocicleta eléctrica (<strong>$200 USD</strong>). Los vehículos de micromovilidad (bicicletas y patinetas) y las baterías de litio tienen valores de referencia marginales de entre <strong>$60 y $100 USD</strong>.</p>
 
 <div class="tool-card-2 chart"  id="herramienta-importar">
   <p class="chart-caption">Calculadora: ¿Te conviene importar tu propio vehículo?</p>
